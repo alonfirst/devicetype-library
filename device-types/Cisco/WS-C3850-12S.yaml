@@ -9,30 +9,6 @@ interfaces:
   - name: GigabitEthernet0/0
     type: 1000base-t
     mgmt_only: true
-  - name: GigabitEthernet1/0/1
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/2
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/3
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/4
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/5
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/6
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/7
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/8
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/9
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/10
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/11
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/12
-    type: 1000base-x-sfp
 module-bays:
   - name: Network Module
     position: '1'
@@ -40,6 +16,42 @@ module-bays:
     position: A
   - name: PS-B
     position: B
+  - name: GigabitEthernet1/0/1
+    position: GigabitEthernet1/0/1
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/2
+    position: GigabitEthernet1/0/2
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/3
+    position: GigabitEthernet1/0/3
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/4
+    position: GigabitEthernet1/0/4
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/5
+    position: GigabitEthernet1/0/5
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/6
+    position: GigabitEthernet1/0/6
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/7
+    position: GigabitEthernet1/0/7
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/8
+    position: GigabitEthernet1/0/8
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/9
+    position: GigabitEthernet1/0/9
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/10
+    position: GigabitEthernet1/0/10
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/11
+    position: GigabitEthernet1/0/11
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/12
+    position: GigabitEthernet1/0/12
+    module_bay_types: [SFP]
 console-ports:
   - name: con0
     type: rj-45

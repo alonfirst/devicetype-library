@@ -203,10 +203,6 @@ interfaces:
     type: 10gbase-t
     poe_mode: pse
     poe_type: type3-ieee802.3bt
-  - name: FortyGigabitEthernet{vc_position:1}/1/1
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet{vc_position:1}/1/2
-    type: 40gbase-x-qsfpp
   - name: StackPort{vc_position:1}/1
     type: cisco-stackwise
   - name: StackPort{vc_position:1}/2
@@ -225,5 +221,11 @@ module-bays:
     position: '2'
   - name: FAN 3
     position: '3'
+  - name: FortyGigabitEthernet{vc_position:1}/1/1
+    position: FortyGigabitEthernet1/1/1
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet{vc_position:1}/1/2
+    position: FortyGigabitEthernet1/1/2
+    module_bay_types: [QSFP+]
 weight: 7.65
 weight_unit: kg

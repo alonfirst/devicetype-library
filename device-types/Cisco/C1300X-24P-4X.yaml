@@ -106,17 +106,22 @@ interfaces:
     type: 1000base-t
     poe_mode: pse
     poe_type: type2-ieee802.3at
-  - name: TenGigabitEthernet1/0/1
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/2
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/3
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/4
-    type: 10gbase-x-sfpp
   - name: Vlan1
     type: virtual
     mgmt_only: false
+module-bays:
+  - name: TenGigabitEthernet1/0/1
+    position: TenGigabitEthernet1/0/1
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TenGigabitEthernet1/0/2
+    position: TenGigabitEthernet1/0/2
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TenGigabitEthernet1/0/3
+    position: TenGigabitEthernet1/0/3
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TenGigabitEthernet1/0/4
+    position: TenGigabitEthernet1/0/4
+    module_bay_types: [SFP, SFP+, SFP28]
 console-ports:
   - name: con0
     type: rj-45

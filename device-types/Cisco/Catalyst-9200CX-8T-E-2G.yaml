@@ -29,10 +29,13 @@ interfaces:
     type: 1000base-t
   - name: GigabitEthernet1/0/8
     type: 1000base-t
+module-bays:
   - name: GigabitEthernet1/1/1
-    type: 1000base-x-sfp
+    position: GigabitEthernet1/1/1
+    module_bay_types: [SFP]
   - name: GigabitEthernet1/1/2
-    type: 1000base-x-sfp
+    position: GigabitEthernet1/1/2
+    module_bay_types: [SFP]
 power-ports:
   - name: PSU
     type: iec-60320-c14

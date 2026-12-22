@@ -68,11 +68,16 @@ interfaces:
     type: 1000base-t
   - name: GigabitEthernet24
     type: 1000base-t
+module-bays:
   - name: GigabitEthernet25
-    type: 1000base-x-sfp
+    position: GigabitEthernet25
+    module_bay_types: [SFP]
   - name: GigabitEthernet26
-    type: 1000base-x-sfp
+    position: GigabitEthernet26
+    module_bay_types: [SFP]
   - name: GigabitEthernet27
-    type: 1000base-x-sfp
+    position: GigabitEthernet27
+    module_bay_types: [SFP]
   - name: GigabitEthernet28
-    type: 1000base-x-sfp
+    position: GigabitEthernet28
+    module_bay_types: [SFP]

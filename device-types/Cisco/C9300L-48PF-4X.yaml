@@ -203,14 +203,6 @@ interfaces:
     type: 1000base-t
     poe_mode: pse
     poe_type: type2-ieee802.3at
-  - name: TenGigabitEthernet{vc_position:1}/1/1
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet{vc_position:1}/1/2
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet{vc_position:1}/1/3
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet{vc_position:1}/1/4
-    type: 10gbase-x-sfpp
   - name: StackPort{vc_position:1}/1
     type: cisco-stackwise
   - name: StackPort{vc_position:1}/2
@@ -229,5 +221,17 @@ module-bays:
     position: '2'
   - name: FAN 3
     position: '3'
+  - name: TenGigabitEthernet{vc_position:1}/1/1
+    position: TenGigabitEthernet1/1/1
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet{vc_position:1}/1/2
+    position: TenGigabitEthernet1/1/2
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet{vc_position:1}/1/3
+    position: TenGigabitEthernet1/1/3
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet{vc_position:1}/1/4
+    position: TenGigabitEthernet1/1/4
+    module_bay_types: [SFP, SFP+]
 weight: 7.03
 weight_unit: kg

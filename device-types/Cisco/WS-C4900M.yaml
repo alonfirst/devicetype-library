@@ -14,22 +14,6 @@ interfaces:
   - name: FastEthernet1
     type: 100base-tx
     mgmt_only: true
-  - name: TenGigabitEthernet1/1
-    type: 10gbase-x-x2
-  - name: TenGigabitEthernet1/2
-    type: 10gbase-x-x2
-  - name: TenGigabitEthernet1/3
-    type: 10gbase-x-x2
-  - name: TenGigabitEthernet1/4
-    type: 10gbase-x-x2
-  - name: TenGigabitEthernet1/5
-    type: 10gbase-x-x2
-  - name: TenGigabitEthernet1/6
-    type: 10gbase-x-x2
-  - name: TenGigabitEthernet1/7
-    type: 10gbase-x-x2
-  - name: TenGigabitEthernet1/8
-    type: 10gbase-x-x2
 module-bays:
   - name: PS1
     position: '1'
@@ -39,3 +23,27 @@ module-bays:
     position: '2'
   - name: Slot 3
     position: '3'
+  - name: TenGigabitEthernet1/1
+    position: TenGigabitEthernet1/1
+    module_bay_types: [X2]
+  - name: TenGigabitEthernet1/2
+    position: TenGigabitEthernet1/2
+    module_bay_types: [X2]
+  - name: TenGigabitEthernet1/3
+    position: TenGigabitEthernet1/3
+    module_bay_types: [X2]
+  - name: TenGigabitEthernet1/4
+    position: TenGigabitEthernet1/4
+    module_bay_types: [X2]
+  - name: TenGigabitEthernet1/5
+    position: TenGigabitEthernet1/5
+    module_bay_types: [X2]
+  - name: TenGigabitEthernet1/6
+    position: TenGigabitEthernet1/6
+    module_bay_types: [X2]
+  - name: TenGigabitEthernet1/7
+    position: TenGigabitEthernet1/7
+    module_bay_types: [X2]
+  - name: TenGigabitEthernet1/8
+    position: TenGigabitEthernet1/8
+    module_bay_types: [X2]

@@ -252,22 +252,23 @@ interfaces:
     enabled: true
     poe_mode: pse
     poe_type: type2-ieee802.3at
-  - name: GigabitEthernet49
-    type: 1000base-x-sfp
-    enabled: true
-  - name: GigabitEthernet50
-    type: 1000base-x-sfp
-    enabled: true
-  - name: GigabitEthernet51
-    type: 1000base-x-sfp
-    enabled: true
-  - name: GigabitEthernet52
-    type: 1000base-x-sfp
-    enabled: true
   - name: Vlan1
     type: virtual
     enabled: true
     mgmt_only: false
+module-bays:
+  - name: GigabitEthernet49
+    position: GigabitEthernet49
+    module_bay_types: [SFP]
+  - name: GigabitEthernet50
+    position: GigabitEthernet50
+    module_bay_types: [SFP]
+  - name: GigabitEthernet51
+    position: GigabitEthernet51
+    module_bay_types: [SFP]
+  - name: GigabitEthernet52
+    position: GigabitEthernet52
+    module_bay_types: [SFP]
 console-ports:
   - name: con0
     type: rj-45

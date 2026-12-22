@@ -112,7 +112,10 @@ interfaces:
     type: 100base-tx
     poe_mode: pse
     poe_type: type1-ieee802.3af
+module-bays:
   - name: GigabitEthernet0/1
-    type: 1000base-x-gbic
+    position: GigabitEthernet0/1
+    module_bay_types: [GBIC]
   - name: GigabitEthernet0/2
-    type: 1000base-x-gbic
+    position: GigabitEthernet0/2
+    module_bay_types: [GBIC]

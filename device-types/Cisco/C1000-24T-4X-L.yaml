@@ -64,13 +64,18 @@ interfaces:
     type: 1000base-t
   - name: GigabitEthernet1/0/24
     type: 1000base-t
-  - name: TenGigabitEthernet1/0/1
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/2
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/3
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/4
-    type: 10gbase-x-sfpp
   - name: Vlan1
     type: virtual
+module-bays:
+  - name: TenGigabitEthernet1/0/1
+    position: TenGigabitEthernet1/0/1
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/2
+    position: TenGigabitEthernet1/0/2
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/3
+    position: TenGigabitEthernet1/0/3
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/4
+    position: TenGigabitEthernet1/0/4
+    module_bay_types: [SFP, SFP+]

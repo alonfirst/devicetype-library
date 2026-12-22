@@ -58,20 +58,25 @@ interfaces:
     type: 1000base-t
   - name: GigabitEthernet{vc_position:1}/0/24
     type: 1000base-t
-  - name: GigabitEthernet{vc_position:1}/0/25
-    type: 1000base-x-sfp
-  - name: GigabitEthernet{vc_position:1}/0/26
-    type: 1000base-x-sfp
-  - name: GigabitEthernet{vc_position:1}/0/27
-    type: 1000base-x-sfp
-  - name: GigabitEthernet{vc_position:1}/0/28
-    type: 1000base-x-sfp
   - name: StackPort{vc_position:1}/1
     type: cisco-stackwise-plus
     label: STACK 1
   - name: StackPort{vc_position:1}/2
     type: cisco-stackwise-plus
     label: STACK 2
+module-bays:
+  - name: GigabitEthernet{vc_position:1}/0/25
+    position: GigabitEthernet1/0/25
+    module_bay_types: [SFP]
+  - name: GigabitEthernet{vc_position:1}/0/26
+    position: GigabitEthernet1/0/26
+    module_bay_types: [SFP]
+  - name: GigabitEthernet{vc_position:1}/0/27
+    position: GigabitEthernet1/0/27
+    module_bay_types: [SFP]
+  - name: GigabitEthernet{vc_position:1}/0/28
+    position: GigabitEthernet1/0/28
+    module_bay_types: [SFP]
 console-ports:
   - name: con0
     type: rj-45

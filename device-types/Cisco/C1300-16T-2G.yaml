@@ -60,16 +60,17 @@ interfaces:
   - name: GigabitEthernet16
     type: 1000base-t
     enabled: true
-  - name: GigabitEthernet17
-    type: 1000base-x-sfp
-    enabled: true
-  - name: GigabitEthernet18
-    type: 1000base-x-sfp
-    enabled: true
   - name: Vlan1
     type: virtual
     enabled: true
     mgmt_only: false
+module-bays:
+  - name: GigabitEthernet17
+    position: GigabitEthernet17
+    module_bay_types: [SFP]
+  - name: GigabitEthernet18
+    position: GigabitEthernet18
+    module_bay_types: [SFP]
 console-ports:
   - name: con0
     type: rj-45

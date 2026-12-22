@@ -203,14 +203,6 @@ interfaces:
     type: 1000base-t
     poe_mode: pse
     poe_type: type2-ieee802.3at
-  - name: GigabitEthernet1/0/49
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/50
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/51
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/52
-    type: 1000base-x-sfp
 console-ports:
   - name: con 0
     type: rj-45
@@ -219,3 +211,15 @@ module-bays:
     position: '0'
   - name: PSU1
     position: '1'
+  - name: GigabitEthernet1/0/49
+    position: GigabitEthernet1/0/49
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/50
+    position: GigabitEthernet1/0/50
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/51
+    position: GigabitEthernet1/0/51
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/52
+    position: GigabitEthernet1/0/52
+    module_bay_types: [SFP]

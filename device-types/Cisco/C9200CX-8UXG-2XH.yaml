@@ -49,7 +49,10 @@ interfaces:
     type: 10gbase-t
     poe_mode: pse
     poe_type: type3-ieee802.3bt
+module-bays:
   - name: TenGigabitEthernet1/1/1
-    type: 10gbase-x-sfpp
+    position: TenGigabitEthernet1/1/1
+    module_bay_types: [SFP, SFP+]
   - name: TenGigabitEthernet1/1/2
-    type: 10gbase-x-sfpp
+    position: TenGigabitEthernet1/1/2
+    module_bay_types: [SFP, SFP+]

@@ -108,18 +108,6 @@ interfaces:
     type: 1000base-t
     poe_mode: pse
     poe_type: type1-ieee802.3af
-  - name: GigabitEthernet{vc_position:1}/0/25
-    type: 1000base-x-sfp
-  - name: GigabitEthernet{vc_position:1}/0/26
-    type: 1000base-x-sfp
-  - name: GigabitEthernet{vc_position:1}/0/27
-    type: 1000base-x-sfp
-  - name: GigabitEthernet{vc_position:1}/0/28
-    type: 1000base-x-sfp
-  - name: TenGigabitEthernet{vc_position:1}/0/1
-    type: 10gbase-x-x2
-  - name: TenGigabitEthernet{vc_position:1}/0/2
-    type: 10gbase-x-x2
   - name: StackPort{vc_position:1}/1
     type: cisco-stackwise-plus
     mgmt_only: false
@@ -132,3 +120,21 @@ console-ports:
 module-bays:
   - name: PSU1
     position: '1'
+  - name: GigabitEthernet{vc_position:1}/0/25
+    position: GigabitEthernet1/0/25
+    module_bay_types: [SFP]
+  - name: GigabitEthernet{vc_position:1}/0/26
+    position: GigabitEthernet1/0/26
+    module_bay_types: [SFP]
+  - name: GigabitEthernet{vc_position:1}/0/27
+    position: GigabitEthernet1/0/27
+    module_bay_types: [SFP]
+  - name: GigabitEthernet{vc_position:1}/0/28
+    position: GigabitEthernet1/0/28
+    module_bay_types: [SFP]
+  - name: TenGigabitEthernet{vc_position:1}/0/1
+    position: TenGigabitEthernet1/0/1
+    module_bay_types: [X2]
+  - name: TenGigabitEthernet{vc_position:1}/0/2
+    position: TenGigabitEthernet1/0/2
+    module_bay_types: [X2]

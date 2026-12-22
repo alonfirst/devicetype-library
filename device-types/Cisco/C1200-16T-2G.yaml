@@ -52,9 +52,12 @@ interfaces:
     type: 1000base-t
   - name: GigabitEthernet16
     type: 1000base-t
-  - name: GigabitEthernet17
-    type: 1000base-x-sfp
-  - name: GigabitEthernet18
-    type: 1000base-x-sfp
   - name: Vlan1
     type: virtual
+module-bays:
+  - name: GigabitEthernet17
+    position: GigabitEthernet17
+    module_bay_types: [SFP]
+  - name: GigabitEthernet18
+    position: GigabitEthernet18
+    module_bay_types: [SFP]

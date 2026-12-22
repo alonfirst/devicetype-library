@@ -12,36 +12,6 @@ weight: 5.89
 weight_unit: lb
 airflow: front-to-rear
 interfaces:
-  - name: TenGigabitEthernet1/0/1
-    type: 10gbase-x-sfpp
-    enabled: true
-  - name: TenGigabitEthernet1/0/2
-    type: 10gbase-x-sfpp
-    enabled: true
-  - name: TenGigabitEthernet1/0/3
-    type: 10gbase-x-sfpp
-    enabled: true
-  - name: TenGigabitEthernet1/0/4
-    type: 10gbase-x-sfpp
-    enabled: true
-  - name: TenGigabitEthernet1/0/5
-    type: 10gbase-x-sfpp
-    enabled: true
-  - name: TenGigabitEthernet1/0/6
-    type: 10gbase-x-sfpp
-    enabled: true
-  - name: TenGigabitEthernet1/0/7
-    type: 10gbase-x-sfpp
-    enabled: true
-  - name: TenGigabitEthernet1/0/8
-    type: 10gbase-x-sfpp
-    enabled: true
-  - name: TenGigabitEthernet1/0/9
-    type: 10gbase-x-sfpp
-    enabled: true
-  - name: TenGigabitEthernet1/0/10
-    type: 10gbase-x-sfpp
-    enabled: true
   - name: TenGigabitEthernet1/0/11
     type: 10gbase-x-sfpp
     description: SFP+/RJ45 Combo
@@ -58,6 +28,37 @@ interfaces:
     type: virtual
     enabled: true
     mgmt_only: false
+module-bays:
+  - name: TenGigabitEthernet1/0/1
+    position: TenGigabitEthernet1/0/1
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/2
+    position: TenGigabitEthernet1/0/2
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/3
+    position: TenGigabitEthernet1/0/3
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/4
+    position: TenGigabitEthernet1/0/4
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/5
+    position: TenGigabitEthernet1/0/5
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/6
+    position: TenGigabitEthernet1/0/6
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/7
+    position: TenGigabitEthernet1/0/7
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/8
+    position: TenGigabitEthernet1/0/8
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/9
+    position: TenGigabitEthernet1/0/9
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/10
+    position: TenGigabitEthernet1/0/10
+    module_bay_types: [SFP, SFP+]
 console-ports:
   - name: con0
     type: rj-45

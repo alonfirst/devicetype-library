@@ -15,6 +15,42 @@ module-bays:
     position: A
   - name: PS-B
     position: B
+  - name: TenGigabitEthernet1/0/1
+    position: TenGigabitEthernet1/0/1
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/2
+    position: TenGigabitEthernet1/0/2
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/3
+    position: TenGigabitEthernet1/0/3
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/4
+    position: TenGigabitEthernet1/0/4
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/5
+    position: TenGigabitEthernet1/0/5
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/6
+    position: TenGigabitEthernet1/0/6
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/7
+    position: TenGigabitEthernet1/0/7
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/8
+    position: TenGigabitEthernet1/0/8
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/9
+    position: TenGigabitEthernet1/0/9
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/10
+    position: TenGigabitEthernet1/0/10
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/11
+    position: TenGigabitEthernet1/0/11
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/0/12
+    position: TenGigabitEthernet1/0/12
+    module_bay_types: [SFP, SFP+]
 console-ports:
   - name: con0
     type: rj-45
@@ -22,27 +58,3 @@ interfaces:
   - name: GigabitEthernet0/0
     type: 1000base-t
     mgmt_only: true
-  - name: TenGigabitEthernet1/0/1
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/2
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/3
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/4
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/5
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/6
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/7
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/8
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/9
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/10
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/11
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/0/12
-    type: 10gbase-x-sfpp
