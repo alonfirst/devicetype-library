@@ -1,0 +1,17 @@
+---
+manufacturer: Ubiquiti
+model: UACC-OM-QSFP28-PSM4
+part_number: UACC-OM-QSFP28-PSM4
+description: 100G QSFP28 transceiver, 1310 nm, single-mode, 2 km
+profile: Transceiver
+attribute_data:
+  form_factor: QSFP28
+  data_rate: 100G
+  media: SMF
+  reach: 2000
+  connector_type: MPO-12/APC
+module_bay_types: [QSFP28]
+comments: '[Ubiquiti UACC-OM-QSFP28-PSM4 specifications](https://techspecs.ui.com/unifi/accessories/uacc-om-qsfp28-psm4)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-x-qsfp28

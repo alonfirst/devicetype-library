@@ -1,0 +1,17 @@
+---
+manufacturer: Ubiquiti
+model: UACC-OM-SFP10-1290
+part_number: UACC-OM-SFP10-1290
+description: 10G SFP+ CWDM transceiver, 1290 nm, single-mode, 20 km
+profile: Transceiver
+attribute_data:
+  form_factor: SFP+
+  data_rate: 10G
+  media: SMF
+  reach: 20000
+  connector_type: Duplex LC
+module_bay_types: [SFP+]
+comments: '[Ubiquiti UACC-OM-SFP10-1290 specifications](https://techspecs.ui.com/unifi/accessories/uacc-om-sfp10)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-x-sfpp

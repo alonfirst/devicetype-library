@@ -1,0 +1,17 @@
+---
+manufacturer: Ubiquiti
+model: UACC-OM-SM-1G-D-I
+part_number: UACC-OM-SM-1G-D-I
+description: 1G SFP transceiver, 1310 nm, single-mode, 20 km
+profile: Transceiver
+attribute_data:
+  form_factor: SFP
+  data_rate: 1G
+  media: SMF
+  reach: 20000
+  connector_type: Duplex LC/UPC
+module_bay_types: [SFP]
+comments: '[Ubiquiti UACC-OM-SM-1G-D-I specifications](https://techspecs.ui.com/unifi/accessories/uacc-om-sm-1g-d-i)'
+interfaces:
+  - name: '{module}'
+    type: 1000base-x-sfp

@@ -1,0 +1,18 @@
+---
+manufacturer: Ubiquiti
+model: UACC-CM-RJ45-MG
+part_number: UACC-CM-RJ45-MG
+description: 10G SFP+ copper transceiver, twisted pair, 100 m
+profile: Transceiver
+attribute_data:
+  form_factor: SFP+
+  data_rate: 10G
+  phy: 10GBASE-T
+  media: Copper
+  reach: 100
+  connector_type: RJ-45
+module_bay_types: [SFP+]
+comments: '[Ubiquiti UACC-CM-RJ45-MG specifications](https://techspecs.ui.com/unifi/accessories/uacc-cm-rj45-mg)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-t

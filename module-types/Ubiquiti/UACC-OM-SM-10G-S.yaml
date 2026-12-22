@@ -1,0 +1,20 @@
+---
+manufacturer: Ubiquiti
+model: UACC-OM-SM-10G-S
+part_number: UACC-OM-SM-10G-S
+description: 10G SFP+ BiDi transceiver, 1270/1330 nm, single-mode, 10 km
+profile: Transceiver
+attribute_data:
+  form_factor: SFP+
+  data_rate: 10G
+  media: SMF
+  reach: 10000
+  connector_type: Simplex LC/UPC
+module_bay_types: [SFP, SFP+]
+comments: |
+  [Ubiquiti UACC-OM-SM-10G-S specifications](https://techspecs.ui.com/unifi/accessories/uacc-om-sm-10g-s)
+
+  Sold as a matched pair whose two ends use opposite TX and RX wavelengths.
+interfaces:
+  - name: '{module}'
+    type: 10gbase-x-sfpp
