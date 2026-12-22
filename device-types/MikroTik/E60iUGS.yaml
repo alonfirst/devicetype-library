@@ -24,9 +24,11 @@ interfaces:
     type: 1000base-t
     poe_mode: pse
     poe_type: type2-ieee802.3at
+module-bays:
   - name: sfp1
-    type: 10gbase-x-sfpp
+    position: sfp1
     label: 2.5G SFP
+    module_bay_types: [SFP]
 power-ports:
   - name: DC jack
     type: dc-terminal

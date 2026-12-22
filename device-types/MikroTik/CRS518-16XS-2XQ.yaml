@@ -20,42 +20,6 @@ interfaces:
   - name: ether1
     type: 1000base-t
     mgmt_only: true
-  - name: sfp28-1
-    type: 25gbase-x-sfp28
-  - name: sfp28-2
-    type: 25gbase-x-sfp28
-  - name: sfp28-3
-    type: 25gbase-x-sfp28
-  - name: sfp28-4
-    type: 25gbase-x-sfp28
-  - name: sfp28-5
-    type: 25gbase-x-sfp28
-  - name: sfp28-6
-    type: 25gbase-x-sfp28
-  - name: sfp28-7
-    type: 25gbase-x-sfp28
-  - name: sfp28-8
-    type: 25gbase-x-sfp28
-  - name: sfp28-9
-    type: 25gbase-x-sfp28
-  - name: sfp28-10
-    type: 25gbase-x-sfp28
-  - name: sfp28-11
-    type: 25gbase-x-sfp28
-  - name: sfp28-12
-    type: 25gbase-x-sfp28
-  - name: sfp28-13
-    type: 25gbase-x-sfp28
-  - name: sfp28-14
-    type: 25gbase-x-sfp28
-  - name: sfp28-15
-    type: 25gbase-x-sfp28
-  - name: sfp28-16
-    type: 25gbase-x-sfp28
-  - name: qsfp28-1-1
-    type: 100gbase-x-qsfp28
-  - name: qsfp28-2-1
-    type: 100gbase-x-qsfp28
 console-ports:
   - name: serial0
     type: rj-45
@@ -80,3 +44,57 @@ module-bays:
   - name: fan4
     position: '4'
     description: Fan tray
+  - name: sfp28-1
+    position: sfp28-1
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-2
+    position: sfp28-2
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-3
+    position: sfp28-3
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-4
+    position: sfp28-4
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-5
+    position: sfp28-5
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-6
+    position: sfp28-6
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-7
+    position: sfp28-7
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-8
+    position: sfp28-8
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-9
+    position: sfp28-9
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-10
+    position: sfp28-10
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-11
+    position: sfp28-11
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-12
+    position: sfp28-12
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-13
+    position: sfp28-13
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-14
+    position: sfp28-14
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-15
+    position: sfp28-15
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-16
+    position: sfp28-16
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: qsfp28-1-1
+    position: qsfp28-1-1
+    module_bay_types: [QSFP+, QSFP28]
+  - name: qsfp28-2-1
+    position: qsfp28-2-1
+    module_bay_types: [QSFP+, QSFP28]

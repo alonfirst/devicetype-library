@@ -41,7 +41,9 @@ interfaces:
     type: 100base-tx
     poe_mode: pse
     poe_type: passive-24v-2pair
-  - name: sfp1
-    type: 1000base-x-sfp
   - name: Wireless 2.4 GHz
     type: ieee802.11n
+module-bays:
+  - name: sfp1
+    position: sfp1
+    module_bay_types: [SFP]

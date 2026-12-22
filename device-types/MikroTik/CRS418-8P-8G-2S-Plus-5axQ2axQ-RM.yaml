@@ -85,18 +85,21 @@ interfaces:
     label: MGMT/BOOT
     type: 1000base-t
     mgmt_only: true
-  - name: sfp-sfpplus1
-    label: SFP+ 1
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus2
-    label: SFP+ 2
-    type: 10gbase-x-sfpp
   - name: wifi1
     label: 2.4 GHz
     type: ieee802.11ax
   - name: wifi2
     label: 5 GHz
     type: ieee802.11ax
+module-bays:
+  - name: sfp-sfpplus1
+    position: sfp-sfpplus1
+    label: SFP+ 1
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus2
+    position: sfp-sfpplus2
+    label: SFP+ 2
+    module_bay_types: [SFP, SFP+]
 power-ports:
   - name: power1
     type: iec-60320-c14

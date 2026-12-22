@@ -21,30 +21,6 @@ interfaces:
   - name: ether2
     type: 10gbase-t
     mgmt_only: true
-  - name: sfp56-1
-    type: 50gbase-x-sfp56
-  - name: sfp56-2
-    type: 50gbase-x-sfp56
-  - name: sfp56-3
-    type: 50gbase-x-sfp56
-  - name: sfp56-4
-    type: 50gbase-x-sfp56
-  - name: sfp56-5
-    type: 50gbase-x-sfp56
-  - name: sfp56-6
-    type: 50gbase-x-sfp56
-  - name: sfp56-7
-    type: 50gbase-x-sfp56
-  - name: sfp56-8
-    type: 50gbase-x-sfp56
-  - name: qsfp56-1-1
-    type: 200gbase-x-qsfp56
-  - name: qsfp56-2-1
-    type: 200gbase-x-qsfp56
-  - name: qsfp56-dd-1-1
-    type: 400gbase-x-qsfpdd
-  - name: qsfp56-dd-2-1
-    type: 400gbase-x-qsfpdd
 module-bays:
   - name: power1
     position: power1
@@ -64,3 +40,39 @@ module-bays:
   - name: fan4
     position: '4'
     description: Fan tray
+  - name: sfp56-1
+    position: sfp56-1
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: sfp56-2
+    position: sfp56-2
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: sfp56-3
+    position: sfp56-3
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: sfp56-4
+    position: sfp56-4
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: sfp56-5
+    position: sfp56-5
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: sfp56-6
+    position: sfp56-6
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: sfp56-7
+    position: sfp56-7
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: sfp56-8
+    position: sfp56-8
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: qsfp56-1-1
+    position: qsfp56-1-1
+    module_bay_types: [QSFP+, QSFP28, QSFP56]
+  - name: qsfp56-2-1
+    position: qsfp56-2-1
+    module_bay_types: [QSFP+, QSFP28, QSFP56]
+  - name: qsfp56-dd-1-1
+    position: qsfp56-dd-1-1
+    module_bay_types: [QSFP+, QSFP28, QSFP56, QSFP-DD]
+  - name: qsfp56-dd-2-1
+    position: qsfp56-dd-2-1
+    module_bay_types: [QSFP+, QSFP28, QSFP56, QSFP-DD]

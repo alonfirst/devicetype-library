@@ -18,14 +18,6 @@ interfaces:
   - name: ether1
     type: 1000base-t
     mgmt_only: true
-  - name: qsfp28-1-1
-    type: 100gbase-x-qsfp28
-  - name: qsfp28-2-1
-    type: 100gbase-x-qsfp28
-  - name: qsfp28-3-1
-    type: 100gbase-x-qsfp28
-  - name: qsfp28-4-1
-    type: 100gbase-x-qsfp28
 console-ports:
   - name: serial0
     type: rj-45
@@ -36,6 +28,18 @@ module-bays:
   - name: power2
     position: power2
     description: Power module
+  - name: qsfp28-1-1
+    position: qsfp28-1-1
+    module_bay_types: [QSFP+, QSFP28]
+  - name: qsfp28-2-1
+    position: qsfp28-2-1
+    module_bay_types: [QSFP+, QSFP28]
+  - name: qsfp28-3-1
+    position: qsfp28-3-1
+    module_bay_types: [QSFP+, QSFP28]
+  - name: qsfp28-4-1
+    position: qsfp28-4-1
+    module_bay_types: [QSFP+, QSFP28]
 power-ports:
   - name: power3
     label: DC 36-57V

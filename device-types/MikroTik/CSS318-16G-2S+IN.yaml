@@ -57,12 +57,15 @@ interfaces:
   - name: Port16
     label: '16'
     type: 1000base-t
+module-bays:
   - name: SFP1
+    position: SFP1
     label: SFP+ 1
-    type: 10gbase-x-sfpp
+    module_bay_types: [SFP, SFP+]
   - name: SFP2
+    position: SFP2
     label: SFP+ 2
-    type: 10gbase-x-sfpp
+    module_bay_types: [SFP, SFP+]
 power-ports:
   - name: PSU0
     label: 100-240 V, 0,25 A MAX, 50/60 Hz

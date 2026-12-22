@@ -32,15 +32,17 @@ interfaces:
     poe_mode: pse
     poe_type: passive-24v-2pair
     type: 1000base-t
-  - name: sfp1
-    label: 2.5G
-    type: 1000base-x-sfp
   - name: Wireless 2.4 GHz
     type: ieee802.11ax
   - name: Wireless 5 GHz
     type: ieee802.11ax
   - name: usb
     type: lte
+module-bays:
+  - name: sfp1
+    position: sfp1
+    label: 2.5G
+    module_bay_types: [SFP]
 power-ports:
   - name: DC
     label: DC

@@ -29,11 +29,13 @@ interfaces:
     label: ETH7 (POE/BOOT)
     poe_mode: pd
     poe_type: passive-24v-2pair
-  - name: sfp-sfpplus1
-    type: 10gbase-x-sfpp
   - name: combo1
     type: 1000base-x-sfp
     label: SFP/ETH
+module-bays:
+  - name: sfp-sfpplus1
+    position: sfp-sfpplus1
+    module_bay_types: [SFP, SFP+]
 console-ports:
   - name: serial0
     type: de-9

@@ -105,18 +105,25 @@ interfaces:
     type: 100base-tx
     label: MGMT
     mgmt_only: true
+module-bays:
   - name: sfp-sfpplus1
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus1
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus2
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus2
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus3
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus3
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus4
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus4
+    module_bay_types: [SFP, SFP+]
   - name: qsfpplus1
-    type: 40gbase-x-qsfpp
+    position: qsfpplus1
+    module_bay_types: [QSFP+]
   - name: qsfpplus2
-    type: 40gbase-x-qsfpp
+    position: qsfpplus2
+    module_bay_types: [QSFP+]
 console-ports:
   - name: serial0
     type: rj-45

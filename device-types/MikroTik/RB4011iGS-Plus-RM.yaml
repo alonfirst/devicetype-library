@@ -44,5 +44,7 @@ interfaces:
     poe_mode: pd
     poe_type: passive-48v-2pair
     description: POE-OUT
+module-bays:
   - name: sfp-sfpplus1
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus1
+    module_bay_types: [SFP, SFP+]

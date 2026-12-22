@@ -7,30 +7,42 @@ is_full_depth: false
 u_height: 1
 comments: '[CRS212-1G-10S-1S+IN Datasheet](https://mikrotik.com/product/CRS212-1G-10S-1SplusIN)'
 interfaces:
-  - name: sfp1
-    type: 1000base-x-sfp
-  - name: sfp2
-    type: 1000base-x-sfp
-  - name: sfp3
-    type: 1000base-x-sfp
-  - name: sfp4
-    type: 1000base-x-sfp
-  - name: sfp5
-    type: 1000base-x-sfp
-  - name: sfp6
-    type: 1000base-x-sfp
-  - name: sfp7
-    type: 1000base-x-sfp
-  - name: sfp8
-    type: 1000base-x-sfp
-  - name: sfp9
-    type: 1000base-x-sfp
-  - name: sfp10
-    type: 1000base-x-sfp
-  - name: sfp-sfpplus1
-    type: 10gbase-x-sfpp
   - name: ether1
     type: 1000base-t
+module-bays:
+  - name: sfp1
+    position: sfp1
+    module_bay_types: [SFP]
+  - name: sfp2
+    position: sfp2
+    module_bay_types: [SFP]
+  - name: sfp3
+    position: sfp3
+    module_bay_types: [SFP]
+  - name: sfp4
+    position: sfp4
+    module_bay_types: [SFP]
+  - name: sfp5
+    position: sfp5
+    module_bay_types: [SFP]
+  - name: sfp6
+    position: sfp6
+    module_bay_types: [SFP]
+  - name: sfp7
+    position: sfp7
+    module_bay_types: [SFP]
+  - name: sfp8
+    position: sfp8
+    module_bay_types: [SFP]
+  - name: sfp9
+    position: sfp9
+    module_bay_types: [SFP]
+  - name: sfp10
+    position: sfp10
+    module_bay_types: [SFP]
+  - name: sfp-sfpplus1
+    position: sfp-sfpplus1
+    module_bay_types: [SFP, SFP+]
 console-ports:
   - name: serial0
     type: rj-45

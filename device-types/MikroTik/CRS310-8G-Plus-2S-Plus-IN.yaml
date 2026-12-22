@@ -25,12 +25,15 @@ interfaces:
     type: 2.5gbase-t
   - name: ether8
     type: 2.5gbase-t
+module-bays:
   - name: sfp-sfpplus1
+    position: sfp-sfpplus1
     label: SFP+ 1
-    type: 10gbase-x-sfpp
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus2
+    position: sfp-sfpplus2
     label: SFP+ 2
-    type: 10gbase-x-sfpp
+    module_bay_types: [SFP, SFP+]
 power-ports:
   - name: power1
     label: DC 18-57V

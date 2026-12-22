@@ -52,18 +52,23 @@ interfaces:
     type: 1000base-t
     poe_mode: pse
     poe_type: type2-ieee802.3at
+module-bays:
   - name: sfp1
+    position: sfp1
     label: '9'
-    type: 1000base-x-sfp
+    module_bay_types: [SFP]
   - name: sfp2
+    position: sfp2
     label: '10'
-    type: 1000base-x-sfp
+    module_bay_types: [SFP]
   - name: sfp3
+    position: sfp3
     label: '11'
-    type: 1000base-x-sfp
+    module_bay_types: [SFP]
   - name: sfp4
+    position: sfp4
     label: '12'
-    type: 1000base-x-sfp
+    module_bay_types: [SFP]
 console-ports:
   - name: serial0
     type: rj-45

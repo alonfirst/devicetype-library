@@ -23,43 +23,56 @@ power-ports:
 power-outlets:
   - name: usb
     type: usb-a
-interfaces:
+module-bays:
   - name: sfp1
-    type: 1000base-x-sfp
+    position: sfp1
     label: SFP1
+    module_bay_types: [SFP]
   - name: sfp2
-    type: 1000base-x-sfp
+    position: sfp2
     label: SFP2
+    module_bay_types: [SFP]
   - name: sfp3
-    type: 1000base-x-sfp
+    position: sfp3
     label: SFP3
+    module_bay_types: [SFP]
   - name: sfp4
-    type: 1000base-x-sfp
+    position: sfp4
     label: SFP4
+    module_bay_types: [SFP]
   - name: sfp5
-    type: 1000base-x-sfp
+    position: sfp5
     label: SFP5
+    module_bay_types: [SFP]
   - name: sfp6
-    type: 1000base-x-sfp
+    position: sfp6
     label: SFP6
+    module_bay_types: [SFP]
   - name: sfp7
-    type: 1000base-x-sfp
+    position: sfp7
     label: SFP7
+    module_bay_types: [SFP]
   - name: sfp8
-    type: 1000base-x-sfp
+    position: sfp8
     label: SFP8
+    module_bay_types: [SFP]
   - name: sfp9
-    type: 1000base-x-sfp
+    position: sfp9
     label: SFP9
+    module_bay_types: [SFP]
   - name: sfp10
-    type: 1000base-x-sfp
+    position: sfp10
     label: SFP10
+    module_bay_types: [SFP]
   - name: sfp11
-    type: 1000base-x-sfp
+    position: sfp11
     label: SFP11
+    module_bay_types: [SFP]
   - name: sfp12
-    type: 1000base-x-sfp
+    position: sfp12
     label: SFP12
+    module_bay_types: [SFP]
   - name: sfp-sfpplus1
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus1
     label: SFP+1
+    module_bay_types: [SFP, SFP+]

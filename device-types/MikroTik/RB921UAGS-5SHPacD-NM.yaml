@@ -18,7 +18,9 @@ interfaces:
     poe_type: passive-24v-2pair
     type: 1000base-t
     description: POE-IN
-  - name: sfp1
-    type: 1000base-x-sfp
   - name: Wireless 5 GHz
     type: ieee802.11ac
+module-bays:
+  - name: sfp1
+    position: sfp1
+    module_bay_types: [SFP]

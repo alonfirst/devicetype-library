@@ -61,12 +61,6 @@ interfaces:
   - name: ether16
     label: '16'
     type: 1000base-t
-  - name: sfp-sfpplus1
-    label: SFP+ 1
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus2
-    label: SFP+ 2
-    type: 10gbase-x-sfpp
   - name: usb
     type: lte
 console-ports:
@@ -80,4 +74,12 @@ module-bays:
   - name: PSU2
     position: PSU2
     description: 100 - 240V AC
+  - name: sfp-sfpplus1
+    position: sfp-sfpplus1
+    label: SFP+ 1
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus2
+    position: sfp-sfpplus2
+    label: SFP+ 2
+    module_bay_types: [SFP, SFP+]
 comments: '[CCR2004-16G-2S+ Datasheet by Kolyan](https://mikrotik.com/product/ccr2004_16g_2splus#fndtn-specifications)'
