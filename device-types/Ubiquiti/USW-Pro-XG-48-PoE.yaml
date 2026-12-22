@@ -207,14 +207,19 @@ interfaces:
     type: 10gbase-t
     poe_mode: pse
     poe_type: type3-ieee802.3bt
+module-bays:
   - name: SFP28 49
-    type: 25gbase-x-sfp28
+    position: SFP28 49
+    module_bay_types: [SFP, SFP+, SFP28]
   - name: SFP28 50
-    type: 25gbase-x-sfp28
+    position: SFP28 50
+    module_bay_types: [SFP, SFP+, SFP28]
   - name: SFP28 51
-    type: 25gbase-x-sfp28
+    position: SFP28 51
+    module_bay_types: [SFP, SFP+, SFP28]
   - name: SFP28 52
-    type: 25gbase-x-sfp28
+    position: SFP28 52
+    module_bay_types: [SFP, SFP+, SFP28]
 power-ports:
   - name: Universal AC input
     type: iec-60320-c14

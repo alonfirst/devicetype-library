@@ -26,10 +26,13 @@ interfaces:
     type: 1000base-t
   - name: eth5
     type: 1000base-t
+module-bays:
   - name: eth6
-    type: 1000base-x-sfp
+    position: eth6
+    module_bay_types: [SFP]
   - name: eth7
-    type: 1000base-x-sfp
+    position: eth7
+    module_bay_types: [SFP]
 console-ports:
   - name: Console
     type: rj-45

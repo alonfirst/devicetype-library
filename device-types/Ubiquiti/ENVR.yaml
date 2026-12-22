@@ -21,12 +21,14 @@ weight_unit: lb
 interfaces:
   - name: LAN 1
     type: 10gbase-t
-  - name: SFP+ 1
-    type: 10gbase-x-sfpp
-  - name: SFP+ 2
-    type: 10gbase-x-sfpp
 module-bays:
   - name: PSU1
     position: '1'
   - name: PSU2
     position: '2'
+  - name: SFP+ 1
+    position: SFP+ 1
+    module_bay_types: [SFP, SFP+]
+  - name: SFP+ 2
+    position: SFP+ 2
+    module_bay_types: [SFP, SFP+]

@@ -29,10 +29,13 @@ interfaces:
     type: 10gbase-t
     poe_mode: pse
     poe_type: type3-ieee802.3bt
+module-bays:
   - name: SFP+ 5
-    type: 10gbase-x-sfpp
+    position: SFP+ 5
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 6
-    type: 10gbase-x-sfpp
+    position: SFP+ 6
+    module_bay_types: [SFP, SFP+]
 console-ports:
   - name: Console
     type: rj-45

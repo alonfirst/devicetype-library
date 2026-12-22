@@ -28,7 +28,10 @@ interfaces:
     poe_type: type2-ieee802.3at
   - name: WAN1
     type: 10gbase-t
+module-bays:
   - name: LAN5
-    type: 10gbase-x-sfpp
+    position: LAN5
+    module_bay_types: [SFP, SFP+]
   - name: WAN2
-    type: 10gbase-x-sfpp
+    position: WAN2
+    module_bay_types: [SFP, SFP+]

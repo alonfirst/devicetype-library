@@ -44,10 +44,13 @@ interfaces:
     type: 1000base-t
     poe_mode: pse
     poe_type: type3-ieee802.3bt
+module-bays:
   - name: SFP+ 9
-    type: 10gbase-x-sfpp
+    position: SFP+ 9
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 10
-    type: 10gbase-x-sfpp
+    position: SFP+ 10
+    module_bay_types: [SFP, SFP+]
 power-ports:
   - name: AC Input
     type: iec-60320-c14

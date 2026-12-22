@@ -15,30 +15,6 @@ airflow: front-to-rear
 front_image: true
 rear_image: false
 interfaces:
-  - name: SFP+ 1
-    type: 10gbase-x-sfpp
-  - name: SFP+ 2
-    type: 10gbase-x-sfpp
-  - name: SFP+ 3
-    type: 10gbase-x-sfpp
-  - name: SFP+ 4
-    type: 10gbase-x-sfpp
-  - name: SFP+ 5
-    type: 10gbase-x-sfpp
-  - name: SFP+ 6
-    type: 10gbase-x-sfpp
-  - name: SFP+ 7
-    type: 10gbase-x-sfpp
-  - name: SFP+ 8
-    type: 10gbase-x-sfpp
-  - name: SFP+ 9
-    type: 10gbase-x-sfpp
-  - name: SFP+ 10
-    type: 10gbase-x-sfpp
-  - name: SFP+ 11
-    type: 10gbase-x-sfpp
-  - name: SFP+ 12
-    type: 10gbase-x-sfpp
   - name: Port 13
     type: 10gbase-t
   - name: Port 14
@@ -47,6 +23,43 @@ interfaces:
     type: 10gbase-t
   - name: Port 16
     type: 10gbase-t
+module-bays:
+  - name: SFP+ 1
+    position: SFP+ 1
+    module_bay_types: [SFP, SFP+]
+  - name: SFP+ 2
+    position: SFP+ 2
+    module_bay_types: [SFP, SFP+]
+  - name: SFP+ 3
+    position: SFP+ 3
+    module_bay_types: [SFP, SFP+]
+  - name: SFP+ 4
+    position: SFP+ 4
+    module_bay_types: [SFP, SFP+]
+  - name: SFP+ 5
+    position: SFP+ 5
+    module_bay_types: [SFP, SFP+]
+  - name: SFP+ 6
+    position: SFP+ 6
+    module_bay_types: [SFP, SFP+]
+  - name: SFP+ 7
+    position: SFP+ 7
+    module_bay_types: [SFP, SFP+]
+  - name: SFP+ 8
+    position: SFP+ 8
+    module_bay_types: [SFP, SFP+]
+  - name: SFP+ 9
+    position: SFP+ 9
+    module_bay_types: [SFP, SFP+]
+  - name: SFP+ 10
+    position: SFP+ 10
+    module_bay_types: [SFP, SFP+]
+  - name: SFP+ 11
+    position: SFP+ 11
+    module_bay_types: [SFP, SFP+]
+  - name: SFP+ 12
+    position: SFP+ 12
+    module_bay_types: [SFP, SFP+]
 console-ports:
   - name: Console
     type: rj-45

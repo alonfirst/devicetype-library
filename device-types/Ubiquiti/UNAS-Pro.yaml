@@ -24,11 +24,13 @@ weight_unit: lb
 interfaces:
   - name: LAN 1
     type: 1000base-t
-  - name: SFP+ 1
-    type: 10gbase-x-sfpp
   - name: Bluetooth Interface
     type: other
     label: Bluetooth 4.1
+module-bays:
+  - name: SFP+ 1
+    position: SFP+ 1
+    module_bay_types: [SFP, SFP+]
 power-ports:
   - name: AC Input
     type: iec-60320-c14

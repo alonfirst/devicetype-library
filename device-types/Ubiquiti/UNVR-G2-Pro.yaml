@@ -24,5 +24,7 @@ power-ports:
 interfaces:
   - name: LAN 1
     type: 2.5gbase-t
+module-bays:
   - name: LAN 2
-    type: 10gbase-x-sfpp
+    position: LAN 2
+    module_bay_types: [SFP, SFP+]

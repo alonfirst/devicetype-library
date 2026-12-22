@@ -30,10 +30,6 @@ interfaces:
     type: gpon
   - name: pon8
     type: gpon
-  - name: SFP+ 1
-    type: 10gbase-x-sfpp
-  - name: SFP+ 2
-    type: 10gbase-x-sfpp
 module-bays:
   - name: PSU1
     label: Power Supply 1
@@ -41,6 +37,12 @@ module-bays:
   - name: PSU2
     label: Power Supply 2
     position: PSU2
+  - name: SFP+ 1
+    position: SFP+ 1
+    module_bay_types: [SFP, SFP+]
+  - name: SFP+ 2
+    position: SFP+ 2
+    module_bay_types: [SFP, SFP+]
 console-ports:
   - name: CONSOLE
     type: rj-45

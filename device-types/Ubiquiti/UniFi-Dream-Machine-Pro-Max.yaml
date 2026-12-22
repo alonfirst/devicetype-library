@@ -45,11 +45,14 @@ interfaces:
   - name: port.9
     type: 2.5gbase-t
     label: Port 9 - WAN 1
+module-bays:
   - name: port.10
-    type: 10gbase-x-sfpp
+    position: port.10
     label: Port 10 - SFP+ WAN 2
+    module_bay_types: [SFP, SFP+]
   - name: port.11
-    type: 10gbase-x-sfpp
+    position: port.11
+    module_bay_types: [SFP, SFP+]
 power-ports:
   - name: Input
     type: iec-60320-c14

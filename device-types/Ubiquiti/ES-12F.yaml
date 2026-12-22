@@ -20,30 +20,6 @@ power-ports:
     type: dc-terminal
     maximum_draw: 56
 interfaces:
-  - name: 0/1
-    type: 1000base-x-sfp
-  - name: 0/2
-    type: 1000base-x-sfp
-  - name: 0/3
-    type: 1000base-x-sfp
-  - name: 0/4
-    type: 1000base-x-sfp
-  - name: 0/5
-    type: 1000base-x-sfp
-  - name: 0/6
-    type: 1000base-x-sfp
-  - name: 0/7
-    type: 1000base-x-sfp
-  - name: 0/8
-    type: 1000base-x-sfp
-  - name: 0/9
-    type: 1000base-x-sfp
-  - name: 0/10
-    type: 1000base-x-sfp
-  - name: 0/11
-    type: 1000base-x-sfp
-  - name: 0/12
-    type: 1000base-x-sfp
   - name: 0/13
     type: 1000base-t
   - name: 0/14
@@ -52,3 +28,40 @@ interfaces:
     type: 1000base-t
   - name: 0/16
     type: 1000base-t
+module-bays:
+  - name: 0/1
+    position: 0/1
+    module_bay_types: [SFP]
+  - name: 0/2
+    position: 0/2
+    module_bay_types: [SFP]
+  - name: 0/3
+    position: 0/3
+    module_bay_types: [SFP]
+  - name: 0/4
+    position: 0/4
+    module_bay_types: [SFP]
+  - name: 0/5
+    position: 0/5
+    module_bay_types: [SFP]
+  - name: 0/6
+    position: 0/6
+    module_bay_types: [SFP]
+  - name: 0/7
+    position: 0/7
+    module_bay_types: [SFP]
+  - name: 0/8
+    position: 0/8
+    module_bay_types: [SFP]
+  - name: 0/9
+    position: 0/9
+    module_bay_types: [SFP]
+  - name: 0/10
+    position: 0/10
+    module_bay_types: [SFP]
+  - name: 0/11
+    position: 0/11
+    module_bay_types: [SFP]
+  - name: 0/12
+    position: 0/12
+    module_bay_types: [SFP]

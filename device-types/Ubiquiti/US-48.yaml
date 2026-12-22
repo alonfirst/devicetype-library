@@ -111,14 +111,19 @@ interfaces:
     type: 1000base-t
   - name: Port 48
     type: 1000base-t
+module-bays:
   - name: SFP+ 1
-    type: 10gbase-x-sfpp
+    position: SFP+ 1
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 2
-    type: 10gbase-x-sfpp
+    position: SFP+ 2
+    module_bay_types: [SFP, SFP+]
   - name: SFP 1
-    type: 1000base-x-sfp
+    position: SFP 1
+    module_bay_types: [SFP]
   - name: SFP 2
-    type: 1000base-x-sfp
+    position: SFP 2
+    module_bay_types: [SFP]
 console-ports:
   - name: Console
     type: rj-45
