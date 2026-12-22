@@ -1,0 +1,22 @@
+---
+manufacturer: Cisco
+model: FET-10G
+part_number: FET-10G
+description: 10G SFP+ transceiver, 850 nm, multimode, 100 m
+weight: 75
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: SFP+
+  data_rate: 10G
+  media: MMF
+  reach: 100
+  connector_type: LC/PC
+module_bay_types: [SFP+]
+comments: |
+  [Cisco 10GBASE SFP+ modules data sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/data_sheet_c78-455693.html)
+
+  Fabric Extender Transceiver for links between Nexus parent switches and fabric extenders.
+interfaces:
+  - name: '{module}'
+    type: 10gbase-x-sfpp

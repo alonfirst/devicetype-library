@@ -1,0 +1,23 @@
+---
+manufacturer: Cisco
+model: QDD-4X100G-FR-S
+part_number: QDD-4X100G-FR-S
+description: 4x100GBASE-FR1 QSFP-DD transceiver, 1310 nm, single-mode, 2 km
+weight: 100
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: QSFP-DD
+  data_rate: 400G
+  phy: 4x100GBASE-FR1
+  media: SMF
+  reach: 2000
+  connector_type: MPO-12/APC
+module_bay_types: [QSFP-DD]
+comments: |
+  [Cisco 400G QSFP-DD Cable and Transceiver Modules Data Sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/datasheet-c78-743172.html)
+
+  Modelled as one interface at the native port speed; add channel interfaces for breakout use.
+interfaces:
+  - name: '{module}'
+    type: 400gbase-x-qsfpdd

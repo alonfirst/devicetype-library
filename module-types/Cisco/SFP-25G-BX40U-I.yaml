@@ -1,0 +1,20 @@
+---
+manufacturer: Cisco
+model: SFP-25G-BX40U-I
+part_number: SFP-25G-BX40U-I
+description: 25GBASE-BR40-U SFP28 transceiver, 1289 nm, single-mode, 40 km
+weight: 75
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: SFP28
+  data_rate: 25G
+  phy: 25GBASE-BR40-U
+  media: SMF
+  reach: 40000
+  connector_type: Simplex LC/PC
+module_bay_types: [SFP28]
+comments: '[Cisco 25GBASE SFP28 Modules Data Sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/datasheet-c78-736950.html)'
+interfaces:
+  - name: '{module}'
+    type: 25gbase-x-sfp28

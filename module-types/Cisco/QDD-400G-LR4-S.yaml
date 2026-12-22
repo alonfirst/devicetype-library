@@ -1,0 +1,20 @@
+---
+manufacturer: Cisco
+model: QDD-400G-LR4-S
+part_number: QDD-400G-LR4-S
+description: 400G-LR4 QSFP-DD transceiver, single-mode, 10 km
+weight: 100
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: QSFP-DD
+  data_rate: 400G
+  phy: 400G-LR4
+  media: SMF
+  reach: 10000
+  connector_type: LC/UPC
+module_bay_types: [QSFP-DD]
+comments: '[Cisco 400G QSFP-DD Cable and Transceiver Modules Data Sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/datasheet-c78-743172.html)'
+interfaces:
+  - name: '{module}'
+    type: 400gbase-lr4

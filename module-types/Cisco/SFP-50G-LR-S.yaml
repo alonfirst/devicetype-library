@@ -1,0 +1,20 @@
+---
+manufacturer: Cisco
+model: SFP-50G-LR-S
+part_number: SFP-50G-LR-S
+description: 50GBASE-LR SFP56 transceiver, 1310 nm, single-mode, 10 km
+weight: 75
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: SFP56
+  data_rate: 50G
+  phy: 50GBASE-LR
+  media: SMF
+  reach: 10000
+  connector_type: LC/PC
+module_bay_types: [SFP28, SFP56]
+comments: '[Cisco 50GBASE SFP56 Modules Data Sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/50gbase-sfp56-modules-ds.html)'
+interfaces:
+  - name: '{module}'
+    type: 50gbase-lr

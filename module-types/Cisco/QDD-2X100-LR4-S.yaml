@@ -1,0 +1,23 @@
+---
+manufacturer: Cisco
+model: QDD-2X100-LR4-S
+part_number: QDD-2X100-LR4-S
+description: 2x100GBASE-LR4 QSFP-DD transceiver, single-mode, 10 km
+weight: 100
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: QSFP-DD
+  data_rate: 200G
+  phy: 2x100GBASE-LR4
+  media: SMF
+  reach: 10000
+  connector_type: Dual CS/UPC
+module_bay_types: [QSFP-DD]
+comments: |
+  [Cisco 400G QSFP-DD Cable and Transceiver Modules Data Sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/datasheet-c78-743172.html)
+
+  Modelled as one interface at the native port speed; add channel interfaces for breakout use.
+interfaces:
+  - name: '{module}'
+    type: 200gbase-x-qsfpdd

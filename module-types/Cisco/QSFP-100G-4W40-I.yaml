@@ -1,0 +1,23 @@
+---
+manufacturer: Cisco
+model: QSFP-100G-4W40-I
+part_number: QSFP-100G-4W40-I
+description: 100G WDM-40 QSFP28 transceiver, single-mode, 40 km
+weight: 100
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: QSFP28
+  data_rate: 100G
+  phy: 100G WDM-40
+  media: SMF
+  reach: 40000
+  connector_type: LC
+module_bay_types: [QSFP28]
+comments: |
+  [Cisco 100GBASE QSFP-100G Modules Data Sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/datasheet-c78-736282.html)
+
+  Reach is 40 km with host FEC and 30 km without.
+interfaces:
+  - name: '{module}'
+    type: 100gbase-x-qsfp28

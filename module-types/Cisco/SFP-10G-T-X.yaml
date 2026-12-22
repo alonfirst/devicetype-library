@@ -8,10 +8,11 @@ profile: Transceiver
 attribute_data:
   phy: 10GBASE-T
   media: Copper
-  reach: 100.0
+  reach: 30.0
   data_rate: 10G
   form_factor: SFP+
   connector_type: RJ-45
+module_bay_types: [SFP+]
 comments: '[Cisco 10GBASE SFP+ modules data sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/data_sheet_c78-455693.html)'
 interfaces:
   - name: '{module}'

@@ -1,0 +1,20 @@
+---
+manufacturer: Cisco
+model: QSFP-100G-FR-S
+part_number: QSFP-100G-FR-S
+description: 100GBASE-FR1 QSFP28 transceiver, 1310 nm, single-mode, 2 km
+weight: 100
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: QSFP28
+  data_rate: 100G
+  phy: 100GBASE-FR1
+  media: SMF
+  reach: 2000
+  connector_type: LC
+module_bay_types: [QSFP28]
+comments: '[Cisco 100GBASE QSFP-100G Modules Data Sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/datasheet-c78-736282.html)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-fr1
