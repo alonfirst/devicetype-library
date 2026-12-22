@@ -70,10 +70,13 @@ interfaces:
   - name: ether21
     type: 100base-t1
     mgmt_only: true
+module-bays:
   - name: qsfp-qsfpplus1
-    type: 40gbase-x-qsfpp
+    position: qsfp-qsfpplus1
+    module_bay_types: [QSFP+]
   - name: qsfp-qsfpplus2
-    type: 40gbase-x-qsfpp
+    position: qsfp-qsfpplus2
+    module_bay_types: [QSFP+]
 console-ports:
   - name: serial0
     type: rj-45

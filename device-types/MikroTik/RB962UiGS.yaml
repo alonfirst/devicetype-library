@@ -19,9 +19,6 @@ console-ports:
   - name: USB
     type: usb-a
 interfaces:
-  - name: sfp1
-    type: 1000base-x-sfp
-    label: SFP1
   - name: ether1
     type: 1000base-tx
     label: Ether1
@@ -47,3 +44,8 @@ interfaces:
     type: ieee802.11g
   - name: Wireless 5 GHz
     type: ieee802.11ac
+module-bays:
+  - name: sfp1
+    position: sfp1
+    label: SFP1
+    module_bay_types: [SFP]

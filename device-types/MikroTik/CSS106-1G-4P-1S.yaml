@@ -40,6 +40,8 @@ interfaces:
     poe_mode: pse
     poe_type: passive-24v-2pair
     description: PoE-Out (passive, 1A per port / 2A total)
+module-bays:
   - name: sfp1
-    type: 1000base-x-sfp
+    position: sfp1
+    module_bay_types: [SFP]
 comments: 'Legacy name: RB260GSP [CSS106-1G-4P-1S Datasheet](https://mikrotik.com/product/RB260GSP)'

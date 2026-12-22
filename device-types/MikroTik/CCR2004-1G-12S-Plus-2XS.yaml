@@ -13,34 +13,49 @@ is_powered: true
 interfaces:
   - name: ether1
     type: 1000base-t
+module-bays:
   - name: sfp-sfpplus1
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus1
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus2
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus2
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus3
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus3
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus4
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus4
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus5
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus5
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus6
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus6
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus7
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus7
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus8
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus8
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus9
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus9
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus10
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus10
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus11
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus11
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus12
-    type: 10gbase-x-sfpp
+    position: sfp-sfpplus12
+    module_bay_types: [SFP, SFP+]
   - name: sfp28-1
-    type: 25gbase-x-sfp28
+    position: sfp28-1
+    module_bay_types: [SFP, SFP+, SFP28]
   - name: sfp28-2
-    type: 25gbase-x-sfp28
+    position: sfp28-2
+    module_bay_types: [SFP, SFP+, SFP28]
 console-ports:
   - name: serial0
     type: rj-45

@@ -5,54 +5,6 @@ slug: mikrotik-crs328-4c-20s-4s-plus-rm
 is_full_depth: false
 u_height: 1
 interfaces:
-  - name: sfp1
-    type: 1000base-x-sfp
-  - name: sfp2
-    type: 1000base-x-sfp
-  - name: sfp3
-    type: 1000base-x-sfp
-  - name: sfp4
-    type: 1000base-x-sfp
-  - name: sfp5
-    type: 1000base-x-sfp
-  - name: sfp6
-    type: 1000base-x-sfp
-  - name: sfp7
-    type: 1000base-x-sfp
-  - name: sfp8
-    type: 1000base-x-sfp
-  - name: sfp9
-    type: 1000base-x-sfp
-  - name: sfp10
-    type: 1000base-x-sfp
-  - name: sfp11
-    type: 1000base-x-sfp
-  - name: sfp12
-    type: 1000base-x-sfp
-  - name: sfp13
-    type: 1000base-x-sfp
-  - name: sfp14
-    type: 1000base-x-sfp
-  - name: sfp15
-    type: 1000base-x-sfp
-  - name: sfp16
-    type: 1000base-x-sfp
-  - name: sfp17
-    type: 1000base-x-sfp
-  - name: sfp18
-    type: 1000base-x-sfp
-  - name: sfp19
-    type: 1000base-x-sfp
-  - name: sfp20
-    type: 1000base-x-sfp
-  - name: sfp-sfpplus1
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus2
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus3
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus4
-    type: 10gbase-x-sfpp
   - name: combo1
     type: 1000base-x-sfp
   - name: combo2
@@ -61,6 +13,79 @@ interfaces:
     type: 1000base-x-sfp
   - name: combo4
     type: 1000base-x-sfp
+module-bays:
+  - name: sfp1
+    position: sfp1
+    module_bay_types: [SFP]
+  - name: sfp2
+    position: sfp2
+    module_bay_types: [SFP]
+  - name: sfp3
+    position: sfp3
+    module_bay_types: [SFP]
+  - name: sfp4
+    position: sfp4
+    module_bay_types: [SFP]
+  - name: sfp5
+    position: sfp5
+    module_bay_types: [SFP]
+  - name: sfp6
+    position: sfp6
+    module_bay_types: [SFP]
+  - name: sfp7
+    position: sfp7
+    module_bay_types: [SFP]
+  - name: sfp8
+    position: sfp8
+    module_bay_types: [SFP]
+  - name: sfp9
+    position: sfp9
+    module_bay_types: [SFP]
+  - name: sfp10
+    position: sfp10
+    module_bay_types: [SFP]
+  - name: sfp11
+    position: sfp11
+    module_bay_types: [SFP]
+  - name: sfp12
+    position: sfp12
+    module_bay_types: [SFP]
+  - name: sfp13
+    position: sfp13
+    module_bay_types: [SFP]
+  - name: sfp14
+    position: sfp14
+    module_bay_types: [SFP]
+  - name: sfp15
+    position: sfp15
+    module_bay_types: [SFP]
+  - name: sfp16
+    position: sfp16
+    module_bay_types: [SFP]
+  - name: sfp17
+    position: sfp17
+    module_bay_types: [SFP]
+  - name: sfp18
+    position: sfp18
+    module_bay_types: [SFP]
+  - name: sfp19
+    position: sfp19
+    module_bay_types: [SFP]
+  - name: sfp20
+    position: sfp20
+    module_bay_types: [SFP]
+  - name: sfp-sfpplus1
+    position: sfp-sfpplus1
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus2
+    position: sfp-sfpplus2
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus3
+    position: sfp-sfpplus3
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus4
+    position: sfp-sfpplus4
+    module_bay_types: [SFP, SFP+]
 console-ports:
   - name: serial0
     type: rj-45

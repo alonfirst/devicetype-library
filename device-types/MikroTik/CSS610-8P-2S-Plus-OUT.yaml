@@ -45,10 +45,13 @@ interfaces:
     type: 1000base-t
     poe_mode: pse
     poe_type: type2-ieee802.3at
+module-bays:
   - name: SFP+1
-    type: 10gbase-x-sfpp
+    position: SFP+1
+    module_bay_types: [SFP, SFP+]
   - name: SFP+2
-    type: 10gbase-x-sfpp
+    position: SFP+2
+    module_bay_types: [SFP, SFP+]
 power-ports:
   - name: DC1
     type: dc-terminal

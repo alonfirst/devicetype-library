@@ -44,9 +44,11 @@ interfaces:
   - name: Ether-08
     label: PORT-08
     type: 1000base-t
-  - name: Sfp-1
-    label: SFP-08
-    type: 1000base-x-sfp
   - name: Wireless 2.4 GHz
     label: WiFi
     type: ieee802.11g
+module-bays:
+  - name: Sfp-1
+    position: Sfp-1
+    label: SFP-08
+    module_bay_types: [SFP]

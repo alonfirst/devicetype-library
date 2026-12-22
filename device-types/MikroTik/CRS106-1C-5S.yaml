@@ -8,15 +8,21 @@ power-ports:
   - name: PSU0
     type: dc-terminal
 interfaces:
-  - name: sfp1
-    type: 1000base-x-sfp
-  - name: sfp2
-    type: 1000base-x-sfp
-  - name: sfp3
-    type: 1000base-x-sfp
-  - name: sfp4
-    type: 1000base-x-sfp
-  - name: sfp5
-    type: 1000base-x-sfp
   - name: combo1
     type: 1000base-x-sfp
+module-bays:
+  - name: sfp1
+    position: sfp1
+    module_bay_types: [SFP]
+  - name: sfp2
+    position: sfp2
+    module_bay_types: [SFP]
+  - name: sfp3
+    position: sfp3
+    module_bay_types: [SFP]
+  - name: sfp4
+    position: sfp4
+    module_bay_types: [SFP]
+  - name: sfp5
+    position: sfp5
+    module_bay_types: [SFP]

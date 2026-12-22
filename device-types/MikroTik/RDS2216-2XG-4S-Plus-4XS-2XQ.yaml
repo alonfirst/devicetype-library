@@ -21,26 +21,6 @@ interfaces:
   - name: ether3
     type: 1000base-t
     mgmt_only: true
-  - name: qsfp28-1-1
-    type: 100gbase-x-qsfp28
-  - name: qsfp28-2-1
-    type: 100gbase-x-qsfp28
-  - name: sfp-sfpplus1
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus2
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus3
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus4
-    type: 10gbase-x-sfpp
-  - name: sfp28-1
-    type: 25gbase-x-sfp28
-  - name: sfp28-2
-    type: 25gbase-x-sfp28
-  - name: sfp28-3
-    type: 25gbase-x-sfp28
-  - name: sfp28-4
-    type: 25gbase-x-sfp28
   - name: SSF-8644 1
     type: other
     description: SSF-8644 1, PCIe 3.0 x4 mode only
@@ -121,3 +101,33 @@ module-bays:
   - name: nvme20
     position: nvme20
     description: U.2 NVMe slot 20, PCIe 2x8 GT/s
+  - name: qsfp28-1-1
+    position: qsfp28-1-1
+    module_bay_types: [QSFP+, QSFP28]
+  - name: qsfp28-2-1
+    position: qsfp28-2-1
+    module_bay_types: [QSFP+, QSFP28]
+  - name: sfp-sfpplus1
+    position: sfp-sfpplus1
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus2
+    position: sfp-sfpplus2
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus3
+    position: sfp-sfpplus3
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus4
+    position: sfp-sfpplus4
+    module_bay_types: [SFP, SFP+]
+  - name: sfp28-1
+    position: sfp28-1
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-2
+    position: sfp28-2
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-3
+    position: sfp28-3
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: sfp28-4
+    position: sfp28-4
+    module_bay_types: [SFP, SFP+, SFP28]

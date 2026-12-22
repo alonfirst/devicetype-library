@@ -21,14 +21,6 @@ interfaces:
   - name: ether2
     type: 10gbase-t
     mgmt_only: true
-  - name: qsfp56-dd-1-1
-    type: 400gbase-x-qsfpdd
-  - name: qsfp56-dd-2-1
-    type: 400gbase-x-qsfpdd
-  - name: qsfp56-dd-3-1
-    type: 400gbase-x-qsfpdd
-  - name: qsfp56-dd-4-1
-    type: 400gbase-x-qsfpdd
 module-bays:
   - name: power1
     position: power1
@@ -42,3 +34,15 @@ module-bays:
   - name: fan2
     position: '2'
     description: Fan tray
+  - name: qsfp56-dd-1-1
+    position: qsfp56-dd-1-1
+    module_bay_types: [QSFP+, QSFP28, QSFP56, QSFP-DD]
+  - name: qsfp56-dd-2-1
+    position: qsfp56-dd-2-1
+    module_bay_types: [QSFP+, QSFP28, QSFP56, QSFP-DD]
+  - name: qsfp56-dd-3-1
+    position: qsfp56-dd-3-1
+    module_bay_types: [QSFP+, QSFP28, QSFP56, QSFP-DD]
+  - name: qsfp56-dd-4-1
+    position: qsfp56-dd-4-1
+    module_bay_types: [QSFP+, QSFP28, QSFP56, QSFP-DD]

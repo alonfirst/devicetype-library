@@ -12,28 +12,38 @@ interfaces:
     label: ETH/PoE in
     poe_mode: pd
     poe_type: type2-ieee802.3at
+module-bays:
   - name: sfp1
-    type: 1000base-x-sfp
+    position: sfp1
+    module_bay_types: [SFP]
   - name: sfp2
-    type: 1000base-x-sfp
+    position: sfp2
+    module_bay_types: [SFP]
   - name: sfp3
-    type: 1000base-x-sfp
+    position: sfp3
+    module_bay_types: [SFP]
   - name: sfp4
-    type: 1000base-x-sfp
+    position: sfp4
+    module_bay_types: [SFP]
   - name: sfp5
-    type: 1000base-x-sfp
+    position: sfp5
+    module_bay_types: [SFP]
   - name: sfp-sfpplus1
+    position: sfp-sfpplus1
     label: SFP+ 1
-    type: 10gbase-x-sfpp
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus2
+    position: sfp-sfpplus2
     label: SFP+ 2
-    type: 10gbase-x-sfpp
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus3
+    position: sfp-sfpplus3
     label: SFP+ 3
-    type: 10gbase-x-sfpp
+    module_bay_types: [SFP, SFP+]
   - name: sfp-sfpplus4
+    position: sfp-sfpplus4
     label: SFP+ 4
-    type: 10gbase-x-sfpp
+    module_bay_types: [SFP, SFP+]
 console-ports:
   - name: serial0
     type: rj-45

@@ -7,57 +7,74 @@ is_full_depth: false
 u_height: 1
 front_image: true
 interfaces:
-  - name: sfp-sfpplus1
-    label: SFP+ 1
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus2
-    label: SFP+ 2
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus3
-    label: SFP+ 3
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus4
-    label: SFP+ 4
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus5
-    label: SFP+ 5
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus6
-    label: SFP+ 6
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus7
-    label: SFP+ 7
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus8
-    label: SFP+ 8
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus9
-    label: SFP+ 9
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus10
-    label: SFP+ 10
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus11
-    label: SFP+ 11
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus12
-    label: SFP+ 12
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus13
-    label: SFP+ 13
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus14
-    label: SFP+ 14
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus15
-    label: SFP+ 15
-    type: 10gbase-x-sfpp
-  - name: sfp-sfpplus16
-    label: SFP+ 16
-    type: 10gbase-x-sfpp
   - name: ether1
     label: ETH/BOOT
     type: 1000base-t
+module-bays:
+  - name: sfp-sfpplus1
+    position: sfp-sfpplus1
+    label: SFP+ 1
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus2
+    position: sfp-sfpplus2
+    label: SFP+ 2
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus3
+    position: sfp-sfpplus3
+    label: SFP+ 3
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus4
+    position: sfp-sfpplus4
+    label: SFP+ 4
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus5
+    position: sfp-sfpplus5
+    label: SFP+ 5
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus6
+    position: sfp-sfpplus6
+    label: SFP+ 6
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus7
+    position: sfp-sfpplus7
+    label: SFP+ 7
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus8
+    position: sfp-sfpplus8
+    label: SFP+ 8
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus9
+    position: sfp-sfpplus9
+    label: SFP+ 9
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus10
+    position: sfp-sfpplus10
+    label: SFP+ 10
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus11
+    position: sfp-sfpplus11
+    label: SFP+ 11
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus12
+    position: sfp-sfpplus12
+    label: SFP+ 12
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus13
+    position: sfp-sfpplus13
+    label: SFP+ 13
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus14
+    position: sfp-sfpplus14
+    label: SFP+ 14
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus15
+    position: sfp-sfpplus15
+    label: SFP+ 15
+    module_bay_types: [SFP, SFP+]
+  - name: sfp-sfpplus16
+    position: sfp-sfpplus16
+    label: SFP+ 16
+    module_bay_types: [SFP, SFP+]
 console-ports:
   - name: serial0
     label: CONSOLE

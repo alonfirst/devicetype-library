@@ -32,14 +32,15 @@ interfaces:
     poe_mode: pse
     poe_type: passive-24v-2pair
     type: 1000base-t
-  - name: sfp1
-    label: SFP
-    type: 1000base-x-sfp
   - name: usb
     type: lte
 module-bays:
   - name: microSD/microSDHC/microSDXC
     position: microSD
+  - name: sfp1
+    position: sfp1
+    label: SFP
+    module_bay_types: [SFP]
 power-ports:
   - name: DC
     label: DC

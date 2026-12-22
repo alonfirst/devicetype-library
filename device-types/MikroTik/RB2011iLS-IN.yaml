@@ -31,5 +31,7 @@ interfaces:
     type: 100base-tx
   - name: ether10
     type: 100base-tx
+module-bays:
   - name: sfp1
-    type: 1000base-x-sfp
+    position: sfp1
+    module_bay_types: [SFP]
