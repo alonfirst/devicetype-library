@@ -1,0 +1,18 @@
+---
+manufacturer: MikroTik
+model: S-85DLC05D
+part_number: S-85DLC05D
+description: 1G SFP transceiver, 850 nm, multimode, 550 m
+profile: Transceiver
+attribute_data:
+  form_factor: SFP
+  data_rate: 1G
+  phy: 1000BASE-SX
+  media: MMF
+  reach: 550
+  connector_type: Duplex LC
+module_bay_types: [SFP]
+comments: '[MikroTik S-85DLC05D specifications](https://mikrotik.com/product/S-85DLC05D-180)'
+interfaces:
+  - name: '{module}'
+    type: 1000base-sx

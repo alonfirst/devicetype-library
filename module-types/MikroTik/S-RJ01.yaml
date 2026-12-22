@@ -1,0 +1,18 @@
+---
+manufacturer: MikroTik
+model: S-RJ01
+part_number: S-RJ01
+description: 1G SFP copper transceiver, twisted pair, 100 m
+profile: Transceiver
+attribute_data:
+  form_factor: SFP
+  data_rate: 1G
+  phy: 1000BASE-T
+  media: Copper
+  reach: 100
+  connector_type: RJ-45
+module_bay_types: [SFP]
+comments: '[MikroTik S-RJ01 specifications](https://mikrotik.com/product/S-RJ01)'
+interfaces:
+  - name: '{module}'
+    type: 1000base-t

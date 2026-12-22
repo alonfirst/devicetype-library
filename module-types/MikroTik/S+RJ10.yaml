@@ -1,0 +1,18 @@
+---
+manufacturer: MikroTik
+model: S+RJ10
+part_number: S+RJ10
+description: 10G SFP+ copper transceiver, twisted pair, 100 m
+profile: Transceiver
+attribute_data:
+  form_factor: SFP+
+  data_rate: 10G
+  phy: 10GBASE-T
+  media: Copper
+  reach: 100
+  connector_type: RJ-45
+module_bay_types: [SFP+]
+comments: '[MikroTik S+RJ10 specifications](https://mikrotik.com/product/s_rj10)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-t

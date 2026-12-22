@@ -1,0 +1,17 @@
+---
+manufacturer: MikroTik
+model: S-55DLC80D
+part_number: S-55DLC80D
+description: 1G SFP transceiver, 1550 nm, single-mode, 80 km
+profile: Transceiver
+attribute_data:
+  form_factor: SFP
+  data_rate: 1G
+  media: SMF
+  reach: 80000
+  connector_type: Duplex LC
+module_bay_types: [SFP]
+comments: '[MikroTik S-55DLC80D specifications](https://mikrotik.com/product/s_55dlc80d)'
+interfaces:
+  - name: '{module}'
+    type: 1000base-x-sfp

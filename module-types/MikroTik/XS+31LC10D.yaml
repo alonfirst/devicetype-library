@@ -1,0 +1,18 @@
+---
+manufacturer: MikroTik
+model: XS+31LC10D
+part_number: XS+31LC10D
+description: 25G SFP28 transceiver, 1310 nm, single-mode, 10 km
+profile: Transceiver
+attribute_data:
+  form_factor: SFP28
+  data_rate: 25G
+  phy: 25GBASE-LR
+  media: SMF
+  reach: 10000
+  connector_type: Duplex LC
+module_bay_types: [SFP, SFP+, SFP28]
+comments: '[MikroTik XS+31LC10D specifications](https://mikrotik.com/product/xs_31lc10d)'
+interfaces:
+  - name: '{module}'
+    type: 25gbase-lr

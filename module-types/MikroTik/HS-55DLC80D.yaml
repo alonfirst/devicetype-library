@@ -1,0 +1,17 @@
+---
+manufacturer: MikroTik
+model: HS-55DLC80D
+part_number: HS-55DLC80D
+description: 2.5G SFP transceiver, 1550 nm, single-mode, 80 km
+profile: Transceiver
+attribute_data:
+  form_factor: SFP
+  data_rate: 2.5G
+  media: SMF
+  reach: 80000
+  connector_type: Duplex LC
+module_bay_types: [SFP]
+comments: '[MikroTik HS-55DLC80D specifications](https://mikrotik.com/product/hs_55dlc80d)'
+interfaces:
+  - name: '{module}'
+    type: 2.5gbase-x-sfp

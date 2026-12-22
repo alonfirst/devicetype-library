@@ -1,0 +1,18 @@
+---
+manufacturer: MikroTik
+model: DDQ+85MP01D
+part_number: DDQ+85MP01D
+description: 400G QSFP-DD transceiver, 850 nm, multimode, 100 m
+profile: Transceiver
+attribute_data:
+  form_factor: QSFP-DD
+  data_rate: 400G
+  phy: 400GBASE-SR8
+  media: MMF
+  reach: 100
+  connector_type: MPO-16
+module_bay_types: [QSFP-DD]
+comments: '[MikroTik DDQ+85MP01D specifications](https://mikrotik.com/product/ddq_85mp01d)'
+interfaces:
+  - name: '{module}'
+    type: 400gbase-sr8
