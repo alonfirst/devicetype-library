@@ -1,0 +1,20 @@
+---
+manufacturer: MikroTik
+model: HS-2733LC20D
+part_number: HS-2733LC20D
+description: 2.5G SFP BiDi transceiver, 1270/1330 nm, single-mode, 20 km
+profile: Transceiver
+attribute_data:
+  form_factor: SFP
+  data_rate: 2.5G
+  media: SMF
+  reach: 20000
+  connector_type: Simplex LC
+module_bay_types: [SFP]
+comments: |
+  [MikroTik HS-2733LC20D specifications](https://mikrotik.com/product/hs_2733lc20d)
+
+  Sold as a matched pair whose two ends use opposite TX and RX wavelengths.
+interfaces:
+  - name: '{module}'
+    type: 2.5gbase-x-sfp

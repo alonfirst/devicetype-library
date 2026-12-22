@@ -1,0 +1,20 @@
+---
+manufacturer: MikroTik
+model: S-53LC20D
+part_number: S-53LC20D
+description: 1G SFP BiDi transceiver, TX 1550/RX 1310 nm, single-mode, 20 km
+profile: Transceiver
+attribute_data:
+  form_factor: SFP
+  data_rate: 1G
+  media: SMF
+  reach: 20000
+  connector_type: Simplex LC
+module_bay_types: [SFP]
+comments: |
+  [MikroTik S-53LC20D specifications](https://mikrotik.com/product/S-3553LC20D)
+
+  Pairs with S-35LC20D; sold together as S-3553LC20D.
+interfaces:
+  - name: '{module}'
+    type: 1000base-x-sfp

@@ -1,0 +1,20 @@
+---
+manufacturer: MikroTik
+model: S+2733LC10D
+part_number: S+2733LC10D
+description: 10G SFP+ BiDi transceiver, 1270/1330 nm, single-mode, 10 km
+profile: Transceiver
+attribute_data:
+  form_factor: SFP+
+  data_rate: 10G
+  media: SMF
+  reach: 10000
+  connector_type: Simplex LC
+module_bay_types: [SFP, SFP+]
+comments: |
+  [MikroTik S+2733LC10D specifications](https://mikrotik.com/product/s_2733lc10d)
+
+  Sold as a matched pair whose two ends use opposite TX and RX wavelengths.
+interfaces:
+  - name: '{module}'
+    type: 10gbase-x-sfpp

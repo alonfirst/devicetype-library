@@ -1,0 +1,20 @@
+---
+manufacturer: MikroTik
+model: S-54LC80D
+part_number: S-54LC80D
+description: 1G SFP BiDi transceiver, TX 1550/RX 1490 nm, single-mode, 80 km
+profile: Transceiver
+attribute_data:
+  form_factor: SFP
+  data_rate: 1G
+  media: SMF
+  reach: 80000
+  connector_type: Simplex LC
+module_bay_types: [SFP]
+comments: |
+  [MikroTik S-54LC80D specifications](https://mikrotik.com/product/s_4554lc80d)
+
+  Pairs with S-45LC80D; sold together as S-4554LC80D.
+interfaces:
+  - name: '{module}'
+    type: 1000base-x-sfp

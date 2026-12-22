@@ -1,0 +1,18 @@
+---
+manufacturer: MikroTik
+model: XQ+85MP01D
+part_number: XQ+85MP01D
+description: 100G QSFP28 transceiver, 850 nm, multimode, 100 m
+profile: Transceiver
+attribute_data:
+  form_factor: QSFP28
+  data_rate: 100G
+  phy: 100GBASE-SR4
+  media: MMF
+  reach: 100
+  connector_type: MPO-12
+module_bay_types: [QSFP+, QSFP28]
+comments: '[MikroTik XQ+85MP01D specifications](https://mikrotik.com/product/xq_85mp01d)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-sr4

@@ -1,0 +1,18 @@
+---
+manufacturer: MikroTik
+model: S+85DLC03D
+part_number: S+85DLC03D
+description: 10G SFP+ transceiver, 850 nm, multimode, 300 m
+profile: Transceiver
+attribute_data:
+  form_factor: SFP+
+  data_rate: 10G
+  phy: 10GBASE-SR
+  media: MMF
+  reach: 300
+  connector_type: Duplex LC
+module_bay_types: [SFP, SFP+]
+comments: '[MikroTik S+85DLC03D specifications](https://mikrotik.com/product/Splus85DLC03D)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-sr

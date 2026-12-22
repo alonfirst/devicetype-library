@@ -1,0 +1,18 @@
+---
+manufacturer: MikroTik
+model: XQ+31LC10D
+part_number: XQ+31LC10D
+description: 100G QSFP28 transceiver, 1310 nm, single-mode, 10 km
+profile: Transceiver
+attribute_data:
+  form_factor: QSFP28
+  data_rate: 100G
+  phy: 100GBASE-LR4
+  media: SMF
+  reach: 10000
+  connector_type: Duplex LC
+module_bay_types: [QSFP28]
+comments: '[MikroTik XQ+31LC10D specifications](https://mikrotik.com/product/xq_31lc10d)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-lr4

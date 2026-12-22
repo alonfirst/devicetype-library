@@ -1,0 +1,17 @@
+---
+manufacturer: MikroTik
+model: HS-85DLC05D
+part_number: HS-85DLC05D
+description: 2.5G SFP transceiver, 850 nm, multimode, 550 m
+profile: Transceiver
+attribute_data:
+  form_factor: SFP
+  data_rate: 2.5G
+  media: MMF
+  reach: 550
+  connector_type: Duplex LC
+module_bay_types: [SFP]
+comments: '[MikroTik HS-85DLC05D specifications](https://mikrotik.com/product/hs_85dlc05d)'
+interfaces:
+  - name: '{module}'
+    type: 2.5gbase-x-sfp

@@ -1,0 +1,20 @@
+---
+manufacturer: MikroTik
+model: XS+2733LC15D
+part_number: XS+2733LC15D
+description: 25G SFP28 BiDi transceiver, 1270/1330 nm, single-mode, 15 km
+profile: Transceiver
+attribute_data:
+  form_factor: SFP28
+  data_rate: 25G
+  media: SMF
+  reach: 15000
+  connector_type: Simplex LC
+module_bay_types: [SFP, SFP+, SFP28]
+comments: |
+  [MikroTik XS+2733LC15D specifications](https://mikrotik.com/product/xs_2733lc15d)
+
+  Sold as a matched pair whose two ends use opposite TX and RX wavelengths.
+interfaces:
+  - name: '{module}'
+    type: 25gbase-x-sfp28
