@@ -1,0 +1,18 @@
+---
+manufacturer: Ubiquiti
+model: UACC-OM-QSFP28-SR4
+part_number: UACC-OM-QSFP28-SR4
+description: 100G QSFP28 transceiver, 850 nm, multimode, 100 m
+profile: Transceiver
+attribute_data:
+  form_factor: QSFP28
+  data_rate: 100G
+  phy: 100GBASE-SR4
+  media: MMF
+  reach: 100
+  connector_type: MPO-12/UPC
+module_bay_types: [QSFP+, QSFP28]
+comments: '[Ubiquiti UACC-OM-QSFP28-SR4 specifications](https://techspecs.ui.com/unifi/accessories/uacc-om-qsfp28-sr4)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-sr4

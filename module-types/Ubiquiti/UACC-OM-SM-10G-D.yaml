@@ -1,0 +1,18 @@
+---
+manufacturer: Ubiquiti
+model: UACC-OM-SM-10G-D
+part_number: UACC-OM-SM-10G-D
+description: 10G SFP+ transceiver, 1310 nm, single-mode, 10 km
+profile: Transceiver
+attribute_data:
+  form_factor: SFP+
+  data_rate: 10G
+  phy: 10GBASE-LR
+  media: SMF
+  reach: 10000
+  connector_type: Duplex LC/UPC
+module_bay_types: [SFP, SFP+]
+comments: '[Ubiquiti UACC-OM-SM-10G-D specifications](https://techspecs.ui.com/unifi/accessories/uacc-om-sm-10g-d)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-lr

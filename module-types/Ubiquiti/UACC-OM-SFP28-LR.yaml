@@ -1,0 +1,18 @@
+---
+manufacturer: Ubiquiti
+model: UACC-OM-SFP28-LR
+part_number: UACC-OM-SFP28-LR
+description: 25G SFP28 transceiver, 1310 nm, single-mode, 10 km
+profile: Transceiver
+attribute_data:
+  form_factor: SFP28
+  data_rate: 25G
+  phy: 25GBASE-LR
+  media: SMF
+  reach: 10000
+  connector_type: Duplex LC/UPC
+module_bay_types: [SFP, SFP+, SFP28]
+comments: '[Ubiquiti UACC-OM-SFP28-LR specifications](https://techspecs.ui.com/unifi/accessories/uacc-om-sfp28-lr)'
+interfaces:
+  - name: '{module}'
+    type: 25gbase-lr

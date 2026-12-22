@@ -1,0 +1,20 @@
+---
+manufacturer: Ubiquiti
+model: UACC-OM-SM-1G-S
+part_number: UACC-OM-SM-1G-S
+description: 1G SFP BiDi transceiver, 1310/1550 nm, single-mode, 3 km
+profile: Transceiver
+attribute_data:
+  form_factor: SFP
+  data_rate: 1G
+  media: SMF
+  reach: 3000
+  connector_type: Simplex LC/UPC
+module_bay_types: [SFP]
+comments: |
+  [Ubiquiti UACC-OM-SM-1G-S specifications](https://techspecs.ui.com/unifi/accessories/1-gbps-bidirectional-single-mode-optical-module)
+
+  Sold as a matched pair whose two ends use opposite TX and RX wavelengths.
+interfaces:
+  - name: '{module}'
+    type: 1000base-x-sfp
