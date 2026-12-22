@@ -14,25 +14,33 @@ module-bays:
     position: '1'
   - name: PSU 2
     position: '2'
+  - name: eth1
+    position: eth1
+    module_bay_types: [SFP, SFP+]
+  - name: eth2
+    position: eth2
+    module_bay_types: [SFP, SFP+]
+  - name: eth3
+    position: eth3
+    module_bay_types: [SFP, SFP+]
+  - name: eth4
+    position: eth4
+    module_bay_types: [SFP, SFP+]
+  - name: eth5
+    position: eth5
+    module_bay_types: [SFP, SFP+]
+  - name: eth6
+    position: eth6
+    module_bay_types: [SFP, SFP+]
+  - name: eth7
+    position: eth7
+    module_bay_types: [SFP, SFP+]
+  - name: eth8
+    position: eth8
+    module_bay_types: [SFP, SFP+]
 interfaces:
   - name: eth0
     type: 1000base-t
-  - name: eth1
-    type: 10gbase-x-sfpp
-  - name: eth2
-    type: 10gbase-x-sfpp
-  - name: eth3
-    type: 10gbase-x-sfpp
-  - name: eth4
-    type: 10gbase-x-sfpp
-  - name: eth5
-    type: 10gbase-x-sfpp
-  - name: eth6
-    type: 10gbase-x-sfpp
-  - name: eth7
-    type: 10gbase-x-sfpp
-  - name: eth8
-    type: 10gbase-x-sfpp
 console-ports:
   - name: Console
     type: rj-45

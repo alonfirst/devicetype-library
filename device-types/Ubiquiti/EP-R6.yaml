@@ -24,5 +24,7 @@ interfaces:
     type: 1000base-t
   - name: eth4
     type: 1000base-t
+module-bays:
   - name: eth5
-    type: 1000base-x-sfp
+    position: eth5
+    module_bay_types: [SFP]

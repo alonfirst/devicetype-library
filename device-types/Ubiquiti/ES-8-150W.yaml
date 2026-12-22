@@ -50,10 +50,13 @@ interfaces:
     type: 1000base-t
     poe_mode: pse
     poe_type: type2-ieee802.3at
+module-bays:
   - name: 0/9
-    type: 1000base-x-sfp
+    position: 0/9
+    module_bay_types: [SFP]
   - name: 0/10
-    type: 1000base-x-sfp
+    position: 0/10
+    module_bay_types: [SFP]
 power-ports:
   - name: PSU1
     type: iec-60320-c14

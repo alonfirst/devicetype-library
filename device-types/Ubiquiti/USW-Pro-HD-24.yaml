@@ -63,14 +63,19 @@ interfaces:
     type: 10gbase-t
   - name: Port 24
     type: 10gbase-t
+module-bays:
   - name: SFP+ 25
-    type: 10gbase-x-sfpp
+    position: SFP+ 25
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 26
-    type: 10gbase-x-sfpp
+    position: SFP+ 26
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 27
-    type: 10gbase-x-sfpp
+    position: SFP+ 27
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 28
-    type: 10gbase-x-sfpp
+    position: SFP+ 28
+    module_bay_types: [SFP, SFP+]
 power-ports:
   - name: Universal AC input
     type: iec-60320-c14

@@ -46,7 +46,10 @@ interfaces:
     type: 1000base-t
   - name: '16'
     type: 1000base-t
+module-bays:
   - name: '17'
-    type: 10gbase-x-sfpp
+    position: '17'
+    module_bay_types: [SFP, SFP+]
   - name: '18'
-    type: 10gbase-x-sfpp
+    position: '18'
+    module_bay_types: [SFP, SFP+]

@@ -15,71 +15,103 @@ rear_image: true
 weight: 10.4
 weight_unit: lb
 airflow: front-to-rear
-interfaces:
+module-bays:
   - name: SFP+ 1
-    type: 10gbase-x-sfpp
+    position: SFP+ 1
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 2
-    type: 10gbase-x-sfpp
+    position: SFP+ 2
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 3
-    type: 10gbase-x-sfpp
+    position: SFP+ 3
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 4
-    type: 10gbase-x-sfpp
+    position: SFP+ 4
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 5
-    type: 10gbase-x-sfpp
+    position: SFP+ 5
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 6
-    type: 10gbase-x-sfpp
+    position: SFP+ 6
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 7
-    type: 10gbase-x-sfpp
+    position: SFP+ 7
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 8
-    type: 10gbase-x-sfpp
+    position: SFP+ 8
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 9
-    type: 10gbase-x-sfpp
+    position: SFP+ 9
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 10
-    type: 10gbase-x-sfpp
+    position: SFP+ 10
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 11
-    type: 10gbase-x-sfpp
+    position: SFP+ 11
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 12
-    type: 10gbase-x-sfpp
+    position: SFP+ 12
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 13
-    type: 10gbase-x-sfpp
+    position: SFP+ 13
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 14
-    type: 10gbase-x-sfpp
+    position: SFP+ 14
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 15
-    type: 10gbase-x-sfpp
+    position: SFP+ 15
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 16
-    type: 10gbase-x-sfpp
+    position: SFP+ 16
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 17
-    type: 10gbase-x-sfpp
+    position: SFP+ 17
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 18
-    type: 10gbase-x-sfpp
+    position: SFP+ 18
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 19
-    type: 10gbase-x-sfpp
+    position: SFP+ 19
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 20
-    type: 10gbase-x-sfpp
+    position: SFP+ 20
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 21
-    type: 10gbase-x-sfpp
+    position: SFP+ 21
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 22
-    type: 10gbase-x-sfpp
+    position: SFP+ 22
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 23
-    type: 10gbase-x-sfpp
+    position: SFP+ 23
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 24
-    type: 10gbase-x-sfpp
+    position: SFP+ 24
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 25
-    type: 10gbase-x-sfpp
+    position: SFP+ 25
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 26
-    type: 10gbase-x-sfpp
+    position: SFP+ 26
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 27
-    type: 10gbase-x-sfpp
+    position: SFP+ 27
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 28
-    type: 10gbase-x-sfpp
+    position: SFP+ 28
+    module_bay_types: [SFP, SFP+]
   - name: SFP28 29
-    type: 25gbase-x-sfp28
+    position: SFP28 29
+    module_bay_types: [SFP, SFP+, SFP28]
   - name: SFP28 30
-    type: 25gbase-x-sfp28
+    position: SFP28 30
+    module_bay_types: [SFP, SFP+, SFP28]
   - name: SFP28 31
-    type: 25gbase-x-sfp28
+    position: SFP28 31
+    module_bay_types: [SFP, SFP+, SFP28]
   - name: SFP28 32
-    type: 25gbase-x-sfp28
+    position: SFP28 32
+    module_bay_types: [SFP, SFP+, SFP28]
 power-ports:
   - name: Universal AC input
     type: iec-60320-c14

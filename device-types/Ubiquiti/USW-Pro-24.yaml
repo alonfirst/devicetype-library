@@ -65,10 +65,13 @@ interfaces:
     type: 1000base-t
   - name: Port 24
     type: 1000base-t
+module-bays:
   - name: Port 25 - SFP+
-    type: 10gbase-x-sfpp
+    position: Port 25 - SFP+
+    module_bay_types: [SFP, SFP+]
   - name: Port 26 - SFP+
-    type: 10gbase-x-sfpp
+    position: Port 26 - SFP+
+    module_bay_types: [SFP, SFP+]
 power-ports:
   - name: Input
     type: iec-60320-c14

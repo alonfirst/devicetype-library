@@ -34,12 +34,15 @@ interfaces:
     type: 1000base-t
   - name: eth9
     type: 1000base-t
-  - name: eth10
-    type: 1000base-x-sfp
-  - name: eth11
-    type: 1000base-x-sfp
   - name: switch0
     type: bridge
+module-bays:
+  - name: eth10
+    position: eth10
+    module_bay_types: [SFP]
+  - name: eth11
+    position: eth11
+    module_bay_types: [SFP]
 console-ports:
   - name: Console
     type: rj-45

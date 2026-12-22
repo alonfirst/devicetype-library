@@ -43,10 +43,13 @@ interfaces:
     type: 2.5gbase-t
   - name: 2.5 GbE 16
     type: 2.5gbase-t
+module-bays:
   - name: SFP+ 1
-    type: 10gbase-x-sfpp
+    position: SFP+ 1
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 2
-    type: 10gbase-x-sfpp
+    position: SFP+ 2
+    module_bay_types: [SFP, SFP+]
 power-ports:
   - name: Input
     type: usb-c

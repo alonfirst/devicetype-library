@@ -28,20 +28,23 @@ interfaces:
   - name: Port 2
     type: 2.5gbase-t
 
-  # SFP+ 10GbE Ports (3-4)
-  - name: Port 3
-    type: 10gbase-x-sfpp
-  - name: Port 4
-    type: 10gbase-x-sfpp
-
-  # SFP28 25GbE Ports (5-6)
-  - name: Port 5
-    type: 25gbase-x-sfp28
-    label: Default WAN 2
-  - name: Port 6
-    type: 25gbase-x-sfp28
 module-bays:
   - name: PSU 1
     position: left
   - name: PSU 2
     position: right
+  # SFP+ 10GbE Ports (3-4)
+  - name: Port 3
+    position: Port 3
+    module_bay_types: [SFP, SFP+]
+  - name: Port 4
+    position: Port 4
+    module_bay_types: [SFP, SFP+]
+  # SFP28 25GbE Ports (5-6)
+  - name: Port 5
+    position: Port 5
+    label: Default WAN 2
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: Port 6
+    position: Port 6
+    module_bay_types: [SFP, SFP+, SFP28]

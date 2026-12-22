@@ -65,7 +65,10 @@ interfaces:
     type: 1000base-t
   - name: 0/24
     type: 1000base-t
+module-bays:
   - name: 0/25
-    type: 1000base-x-sfp
+    position: 0/25
+    module_bay_types: [SFP]
   - name: 0/26
-    type: 1000base-x-sfp
+    position: 0/26
+    module_bay_types: [SFP]

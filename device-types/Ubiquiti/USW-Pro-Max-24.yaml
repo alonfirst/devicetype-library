@@ -66,11 +66,14 @@ interfaces:
     type: 2.5gbase-t
   - name: Port 24
     type: 2.5gbase-t
+module-bays:
   # SFP+ uplink ports (25-26)
   - name: SFP+ 25
-    type: 10gbase-x-sfpp
+    position: SFP+ 25
+    module_bay_types: [SFP, SFP+]
   - name: SFP+ 26
-    type: 10gbase-x-sfpp
+    position: SFP+ 26
+    module_bay_types: [SFP, SFP+]
 power-ports:
   - name: AC Input
     type: iec-60320-c14
