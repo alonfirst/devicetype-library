@@ -34,5 +34,7 @@ interfaces:
     type: 100base-tx
   - name: FastEthernet0/9
     type: 100base-fx
+module-bays:
   - name: GigabitEthernet0/1
-    type: 1000base-x-sfp
+    position: GigabitEthernet0/1
+    module_bay_types: [SFP]

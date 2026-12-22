@@ -10,206 +10,6 @@ weight_unit: kg
 airflow: front-to-rear
 comments: '[Cisco C9550 Series Smart Switches Data Sheet](https://www.cisco.com/c/en/us/products/collateral/networking/switches/c9550-series-smart-switches-ds.html)'
 interfaces:
-  - name: FiftyGigE1/0/1
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/2
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/3
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/4
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/5
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/6
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/7
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/8
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/9
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/10
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/11
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/12
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/13
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/14
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/15
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/16
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/17
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/18
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/19
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/20
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/21
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/22
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/23
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/24
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/25
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/26
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/27
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/28
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/29
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/30
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/31
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/32
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/33
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/34
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/35
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/36
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/37
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/38
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/39
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/40
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/41
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/42
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/43
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/44
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/45
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/46
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/47
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/48
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/49
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/50
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/51
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/52
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/53
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/54
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/55
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/56
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/57
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/58
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/59
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/60
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/61
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/62
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/63
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/64
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/65
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/66
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/67
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/68
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/69
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/70
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/71
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/72
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/73
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/74
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/75
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/76
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/77
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/78
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/79
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/80
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/81
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/82
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/83
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/84
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/85
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/86
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/87
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/88
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/89
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/90
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/91
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/92
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/93
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/94
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/95
-    type: 50gbase-x-sfp56
-  - name: FiftyGigE1/0/96
-    type: 50gbase-x-sfp56
-  - name: FourHundredGigE1/0/97
-    type: 400gbase-x-qsfpdd
-  - name: FourHundredGigE1/0/98
-    type: 400gbase-x-qsfpdd
-  - name: FourHundredGigE1/0/99
-    type: 400gbase-x-qsfpdd
-  - name: FourHundredGigE1/0/100
-    type: 400gbase-x-qsfpdd
   - name: GigabitEthernet0/0
     type: 1000base-t
     mgmt_only: true
@@ -229,3 +29,303 @@ module-bays:
     position: '2'
   - name: FAN-3
     position: '3'
+  - name: FiftyGigE1/0/1
+    position: FiftyGigE1/0/1
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/2
+    position: FiftyGigE1/0/2
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/3
+    position: FiftyGigE1/0/3
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/4
+    position: FiftyGigE1/0/4
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/5
+    position: FiftyGigE1/0/5
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/6
+    position: FiftyGigE1/0/6
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/7
+    position: FiftyGigE1/0/7
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/8
+    position: FiftyGigE1/0/8
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/9
+    position: FiftyGigE1/0/9
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/10
+    position: FiftyGigE1/0/10
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/11
+    position: FiftyGigE1/0/11
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/12
+    position: FiftyGigE1/0/12
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/13
+    position: FiftyGigE1/0/13
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/14
+    position: FiftyGigE1/0/14
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/15
+    position: FiftyGigE1/0/15
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/16
+    position: FiftyGigE1/0/16
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/17
+    position: FiftyGigE1/0/17
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/18
+    position: FiftyGigE1/0/18
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/19
+    position: FiftyGigE1/0/19
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/20
+    position: FiftyGigE1/0/20
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/21
+    position: FiftyGigE1/0/21
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/22
+    position: FiftyGigE1/0/22
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/23
+    position: FiftyGigE1/0/23
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/24
+    position: FiftyGigE1/0/24
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/25
+    position: FiftyGigE1/0/25
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/26
+    position: FiftyGigE1/0/26
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/27
+    position: FiftyGigE1/0/27
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/28
+    position: FiftyGigE1/0/28
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/29
+    position: FiftyGigE1/0/29
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/30
+    position: FiftyGigE1/0/30
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/31
+    position: FiftyGigE1/0/31
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/32
+    position: FiftyGigE1/0/32
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/33
+    position: FiftyGigE1/0/33
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/34
+    position: FiftyGigE1/0/34
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/35
+    position: FiftyGigE1/0/35
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/36
+    position: FiftyGigE1/0/36
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/37
+    position: FiftyGigE1/0/37
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/38
+    position: FiftyGigE1/0/38
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/39
+    position: FiftyGigE1/0/39
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/40
+    position: FiftyGigE1/0/40
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/41
+    position: FiftyGigE1/0/41
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/42
+    position: FiftyGigE1/0/42
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/43
+    position: FiftyGigE1/0/43
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/44
+    position: FiftyGigE1/0/44
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/45
+    position: FiftyGigE1/0/45
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/46
+    position: FiftyGigE1/0/46
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/47
+    position: FiftyGigE1/0/47
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/48
+    position: FiftyGigE1/0/48
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/49
+    position: FiftyGigE1/0/49
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/50
+    position: FiftyGigE1/0/50
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/51
+    position: FiftyGigE1/0/51
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/52
+    position: FiftyGigE1/0/52
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/53
+    position: FiftyGigE1/0/53
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/54
+    position: FiftyGigE1/0/54
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/55
+    position: FiftyGigE1/0/55
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/56
+    position: FiftyGigE1/0/56
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/57
+    position: FiftyGigE1/0/57
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/58
+    position: FiftyGigE1/0/58
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/59
+    position: FiftyGigE1/0/59
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/60
+    position: FiftyGigE1/0/60
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/61
+    position: FiftyGigE1/0/61
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/62
+    position: FiftyGigE1/0/62
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/63
+    position: FiftyGigE1/0/63
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/64
+    position: FiftyGigE1/0/64
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/65
+    position: FiftyGigE1/0/65
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/66
+    position: FiftyGigE1/0/66
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/67
+    position: FiftyGigE1/0/67
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/68
+    position: FiftyGigE1/0/68
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/69
+    position: FiftyGigE1/0/69
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/70
+    position: FiftyGigE1/0/70
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/71
+    position: FiftyGigE1/0/71
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/72
+    position: FiftyGigE1/0/72
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/73
+    position: FiftyGigE1/0/73
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/74
+    position: FiftyGigE1/0/74
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/75
+    position: FiftyGigE1/0/75
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/76
+    position: FiftyGigE1/0/76
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/77
+    position: FiftyGigE1/0/77
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/78
+    position: FiftyGigE1/0/78
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/79
+    position: FiftyGigE1/0/79
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/80
+    position: FiftyGigE1/0/80
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/81
+    position: FiftyGigE1/0/81
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/82
+    position: FiftyGigE1/0/82
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/83
+    position: FiftyGigE1/0/83
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/84
+    position: FiftyGigE1/0/84
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/85
+    position: FiftyGigE1/0/85
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/86
+    position: FiftyGigE1/0/86
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/87
+    position: FiftyGigE1/0/87
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/88
+    position: FiftyGigE1/0/88
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/89
+    position: FiftyGigE1/0/89
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/90
+    position: FiftyGigE1/0/90
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/91
+    position: FiftyGigE1/0/91
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/92
+    position: FiftyGigE1/0/92
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/93
+    position: FiftyGigE1/0/93
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/94
+    position: FiftyGigE1/0/94
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/95
+    position: FiftyGigE1/0/95
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FiftyGigE1/0/96
+    position: FiftyGigE1/0/96
+    module_bay_types: [SFP, SFP+, SFP28, SFP56]
+  - name: FourHundredGigE1/0/97
+    position: FourHundredGigE1/0/97
+    module_bay_types: [QSFP+, QSFP28, QSFP56, QSFP-DD]
+  - name: FourHundredGigE1/0/98
+    position: FourHundredGigE1/0/98
+    module_bay_types: [QSFP+, QSFP28, QSFP56, QSFP-DD]
+  - name: FourHundredGigE1/0/99
+    position: FourHundredGigE1/0/99
+    module_bay_types: [QSFP+, QSFP28, QSFP56, QSFP-DD]
+  - name: FourHundredGigE1/0/100
+    position: FourHundredGigE1/0/100
+    module_bay_types: [QSFP+, QSFP28, QSFP56, QSFP-DD]

@@ -108,14 +108,6 @@ interfaces:
     type: 1000base-t
   - name: GigabitEthernet1/48
     type: 1000base-t
-  - name: TenGigabitEthernet1/49
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/50
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/51
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/52
-    type: 10gbase-x-sfpp
 console-ports:
   - name: con0
     type: rj-45
@@ -124,3 +116,15 @@ module-bays:
     position: '0'
   - name: PSU1
     position: '1'
+  - name: TenGigabitEthernet1/49
+    position: TenGigabitEthernet1/49
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/50
+    position: TenGigabitEthernet1/50
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/51
+    position: TenGigabitEthernet1/51
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/52
+    position: TenGigabitEthernet1/52
+    module_bay_types: [SFP, SFP+]

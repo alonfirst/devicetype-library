@@ -112,13 +112,18 @@ interfaces:
     type: 1000base-t
     poe_mode: pse
     poe_type: type2-ieee802.3at
-  - name: GigabitEthernet1/0/25
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/26
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/27
-    type: 1000base-x-sfp
-  - name: GigabitEthernet1/0/28
-    type: 1000base-x-sfp
   - name: Vlan1
     type: virtual
+module-bays:
+  - name: GigabitEthernet1/0/25
+    position: GigabitEthernet1/0/25
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/26
+    position: GigabitEthernet1/0/26
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/27
+    position: GigabitEthernet1/0/27
+    module_bay_types: [SFP]
+  - name: GigabitEthernet1/0/28
+    position: GigabitEthernet1/0/28
+    module_bay_types: [SFP]

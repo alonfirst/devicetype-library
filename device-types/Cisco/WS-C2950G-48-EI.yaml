@@ -109,7 +109,10 @@ interfaces:
     type: 100base-tx
   - name: FastEthernet0/48
     type: 100base-tx
+module-bays:
   - name: GigabitEthernet0/1
-    type: 1000base-x-gbic
+    position: GigabitEthernet0/1
+    module_bay_types: [GBIC]
   - name: GigabitEthernet0/2
-    type: 1000base-x-gbic
+    position: GigabitEthernet0/2
+    module_bay_types: [GBIC]

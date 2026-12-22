@@ -20,63 +20,91 @@ module-bays:
     position: '0'
   - name: PS-1
     position: '1'
+  - name: TwentyFiveGigE1/0/1
+    position: TwentyFiveGigE1/0/1
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/2
+    position: TwentyFiveGigE1/0/2
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/3
+    position: TwentyFiveGigE1/0/3
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/4
+    position: TwentyFiveGigE1/0/4
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/5
+    position: TwentyFiveGigE1/0/5
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/6
+    position: TwentyFiveGigE1/0/6
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/7
+    position: TwentyFiveGigE1/0/7
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/8
+    position: TwentyFiveGigE1/0/8
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/9
+    position: TwentyFiveGigE1/0/9
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/10
+    position: TwentyFiveGigE1/0/10
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/11
+    position: TwentyFiveGigE1/0/11
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/12
+    position: TwentyFiveGigE1/0/12
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/13
+    position: TwentyFiveGigE1/0/13
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/14
+    position: TwentyFiveGigE1/0/14
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/15
+    position: TwentyFiveGigE1/0/15
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/16
+    position: TwentyFiveGigE1/0/16
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/17
+    position: TwentyFiveGigE1/0/17
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/18
+    position: TwentyFiveGigE1/0/18
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/19
+    position: TwentyFiveGigE1/0/19
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/20
+    position: TwentyFiveGigE1/0/20
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/21
+    position: TwentyFiveGigE1/0/21
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/22
+    position: TwentyFiveGigE1/0/22
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/23
+    position: TwentyFiveGigE1/0/23
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE1/0/24
+    position: TwentyFiveGigE1/0/24
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: HundredGigE1/0/25
+    position: HundredGigE1/0/25
+    module_bay_types: [QSFP+, QSFP28]
+  - name: HundredGigE1/0/26
+    position: HundredGigE1/0/26
+    module_bay_types: [QSFP+, QSFP28]
+  - name: HundredGigE1/0/27
+    position: HundredGigE1/0/27
+    module_bay_types: [QSFP+, QSFP28]
+  - name: HundredGigE1/0/28
+    position: HundredGigE1/0/28
+    module_bay_types: [QSFP+, QSFP28]
 interfaces:
   - name: GigabitEthernet0/0
     type: 1000base-t
     mgmt_only: true
-  - name: TwentyFiveGigE1/0/1
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/2
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/3
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/4
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/5
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/6
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/7
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/8
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/9
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/10
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/11
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/12
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/13
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/14
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/15
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/16
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/17
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/18
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/19
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/20
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/21
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/22
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/23
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE1/0/24
-    type: 25gbase-x-sfp28
-  - name: HundredGigE1/0/25
-    type: 100gbase-x-qsfp28
-  - name: HundredGigE1/0/26
-    type: 100gbase-x-qsfp28
-  - name: HundredGigE1/0/27
-    type: 100gbase-x-qsfp28
-  - name: HundredGigE1/0/28
-    type: 100gbase-x-qsfp28

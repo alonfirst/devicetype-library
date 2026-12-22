@@ -116,11 +116,16 @@ interfaces:
     type: 1000base-t
   - name: GigabitEthernet48
     type: 1000base-t
+module-bays:
   - name: GigabitEthernet49
-    type: 10gbase-x-sfpp
+    position: GigabitEthernet49
+    module_bay_types: [SFP, SFP+]
   - name: GigabitEthernet50
-    type: 10gbase-x-sfpp
+    position: GigabitEthernet50
+    module_bay_types: [SFP, SFP+]
   - name: GigabitEthernet51
-    type: 10gbase-x-sfpp
+    position: GigabitEthernet51
+    module_bay_types: [SFP, SFP+]
   - name: GigabitEthernet52
-    type: 10gbase-x-sfpp
+    position: GigabitEthernet52
+    module_bay_types: [SFP, SFP+]

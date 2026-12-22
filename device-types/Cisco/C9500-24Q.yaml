@@ -18,54 +18,6 @@ interfaces:
   - name: GigabitEthernet0/0
     type: 1000base-t
     mgmt_only: true
-  - name: FortyGigabitEthernet1/0/1
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/2
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/3
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/4
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/5
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/6
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/7
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/8
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/9
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/10
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/11
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/12
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/13
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/14
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/15
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/16
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/17
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/18
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/19
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/20
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/21
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/22
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/23
-    type: 40gbase-x-qsfpp
-  - name: FortyGigabitEthernet1/0/24
-    type: 40gbase-x-qsfpp
 module-bays:
   - name: Power Supply Module 1
     label: PS1
@@ -73,3 +25,75 @@ module-bays:
   - name: Power Supply Module 2
     label: PS2
     position: '2'
+  - name: FortyGigabitEthernet1/0/1
+    position: FortyGigabitEthernet1/0/1
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/2
+    position: FortyGigabitEthernet1/0/2
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/3
+    position: FortyGigabitEthernet1/0/3
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/4
+    position: FortyGigabitEthernet1/0/4
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/5
+    position: FortyGigabitEthernet1/0/5
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/6
+    position: FortyGigabitEthernet1/0/6
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/7
+    position: FortyGigabitEthernet1/0/7
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/8
+    position: FortyGigabitEthernet1/0/8
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/9
+    position: FortyGigabitEthernet1/0/9
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/10
+    position: FortyGigabitEthernet1/0/10
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/11
+    position: FortyGigabitEthernet1/0/11
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/12
+    position: FortyGigabitEthernet1/0/12
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/13
+    position: FortyGigabitEthernet1/0/13
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/14
+    position: FortyGigabitEthernet1/0/14
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/15
+    position: FortyGigabitEthernet1/0/15
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/16
+    position: FortyGigabitEthernet1/0/16
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/17
+    position: FortyGigabitEthernet1/0/17
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/18
+    position: FortyGigabitEthernet1/0/18
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/19
+    position: FortyGigabitEthernet1/0/19
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/20
+    position: FortyGigabitEthernet1/0/20
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/21
+    position: FortyGigabitEthernet1/0/21
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/22
+    position: FortyGigabitEthernet1/0/22
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/23
+    position: FortyGigabitEthernet1/0/23
+    module_bay_types: [QSFP+]
+  - name: FortyGigabitEthernet1/0/24
+    position: FortyGigabitEthernet1/0/24
+    module_bay_types: [QSFP+]

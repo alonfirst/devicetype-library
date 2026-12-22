@@ -14,70 +14,6 @@ interfaces:
   - name: FastEthernet1
     type: 100base-tx
     mgmt_only: true
-  - name: TenGigabitEthernet1/1
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/2
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/3
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/4
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/5
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/6
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/7
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/8
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/9
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/10
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/11
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/12
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/13
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/14
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/15
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/16
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/17
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/18
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/19
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/20
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/21
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/22
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/23
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/24
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/25
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/26
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/27
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/28
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/29
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/30
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/31
-    type: 10gbase-x-sfpp
-  - name: TenGigabitEthernet1/32
-    type: 10gbase-x-sfpp
 module-bays:
   - name: Network Module
     position: '2'
@@ -85,3 +21,99 @@ module-bays:
     position: '1'
   - name: PS2
     position: '2'
+  - name: TenGigabitEthernet1/1
+    position: TenGigabitEthernet1/1
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/2
+    position: TenGigabitEthernet1/2
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/3
+    position: TenGigabitEthernet1/3
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/4
+    position: TenGigabitEthernet1/4
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/5
+    position: TenGigabitEthernet1/5
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/6
+    position: TenGigabitEthernet1/6
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/7
+    position: TenGigabitEthernet1/7
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/8
+    position: TenGigabitEthernet1/8
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/9
+    position: TenGigabitEthernet1/9
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/10
+    position: TenGigabitEthernet1/10
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/11
+    position: TenGigabitEthernet1/11
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/12
+    position: TenGigabitEthernet1/12
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/13
+    position: TenGigabitEthernet1/13
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/14
+    position: TenGigabitEthernet1/14
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/15
+    position: TenGigabitEthernet1/15
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/16
+    position: TenGigabitEthernet1/16
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/17
+    position: TenGigabitEthernet1/17
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/18
+    position: TenGigabitEthernet1/18
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/19
+    position: TenGigabitEthernet1/19
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/20
+    position: TenGigabitEthernet1/20
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/21
+    position: TenGigabitEthernet1/21
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/22
+    position: TenGigabitEthernet1/22
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/23
+    position: TenGigabitEthernet1/23
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/24
+    position: TenGigabitEthernet1/24
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/25
+    position: TenGigabitEthernet1/25
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/26
+    position: TenGigabitEthernet1/26
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/27
+    position: TenGigabitEthernet1/27
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/28
+    position: TenGigabitEthernet1/28
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/29
+    position: TenGigabitEthernet1/29
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/30
+    position: TenGigabitEthernet1/30
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/31
+    position: TenGigabitEthernet1/31
+    module_bay_types: [SFP, SFP+]
+  - name: TenGigabitEthernet1/32
+    position: TenGigabitEthernet1/32
+    module_bay_types: [SFP, SFP+]

@@ -212,11 +212,16 @@ interfaces:
     type: 1000base-t
     poe_mode: pse
     poe_type: type2-ieee802.3at
+module-bays:
   - name: GigabitEthernet49
-    type: 1000base-x-sfp
+    position: GigabitEthernet49
+    module_bay_types: [SFP]
   - name: GigabitEthernet50
-    type: 1000base-x-sfp
+    position: GigabitEthernet50
+    module_bay_types: [SFP]
   - name: GigabitEthernet51
-    type: 1000base-x-sfp
+    position: GigabitEthernet51
+    module_bay_types: [SFP]
   - name: GigabitEthernet52
-    type: 1000base-x-sfp
+    position: GigabitEthernet52
+    module_bay_types: [SFP]
