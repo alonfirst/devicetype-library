@@ -112,14 +112,6 @@ interfaces:
     type: 1000base-t
   - name: GigabitEthernet{vc_position:1}/0/48
     type: 1000base-t
-  - name: GigabitEthernet{vc_position:1}/1/1
-    type: 1000base-x-sfp
-  - name: GigabitEthernet{vc_position:1}/1/2
-    type: 1000base-x-sfp
-  - name: GigabitEthernet{vc_position:1}/1/3
-    type: 1000base-x-sfp
-  - name: GigabitEthernet{vc_position:1}/1/4
-    type: 1000base-x-sfp
   - name: StackPort{vc_position:1}/1
     type: cisco-stackwise
   - name: StackPort{vc_position:1}/2
@@ -138,3 +130,15 @@ module-bays:
     position: '2'
   - name: FAN 3
     position: '3'
+  - name: GigabitEthernet{vc_position:1}/1/1
+    position: GigabitEthernet1/1/1
+    module_bay_types: [SFP]
+  - name: GigabitEthernet{vc_position:1}/1/2
+    position: GigabitEthernet1/1/2
+    module_bay_types: [SFP]
+  - name: GigabitEthernet{vc_position:1}/1/3
+    position: GigabitEthernet1/1/3
+    module_bay_types: [SFP]
+  - name: GigabitEthernet{vc_position:1}/1/4
+    position: GigabitEthernet1/1/4
+    module_bay_types: [SFP]

@@ -105,18 +105,23 @@ interfaces:
     type: 100base-tx
   - name: FastEthernet{vc_position:1}/0/48
     type: 100base-tx
-  - name: GigabitEthernet{vc_position:1}/0/1
-    type: 1000base-x-sfp
-  - name: GigabitEthernet{vc_position:1}/0/2
-    type: 1000base-x-sfp
-  - name: GigabitEthernet{vc_position:1}/0/3
-    type: 1000base-x-sfp
-  - name: GigabitEthernet{vc_position:1}/0/4
-    type: 1000base-x-sfp
   - name: Stack 1
     type: cisco-stackwise
   - name: Stack 2
     type: cisco-stackwise
+module-bays:
+  - name: GigabitEthernet{vc_position:1}/0/1
+    position: GigabitEthernet1/0/1
+    module_bay_types: [SFP]
+  - name: GigabitEthernet{vc_position:1}/0/2
+    position: GigabitEthernet1/0/2
+    module_bay_types: [SFP]
+  - name: GigabitEthernet{vc_position:1}/0/3
+    position: GigabitEthernet1/0/3
+    module_bay_types: [SFP]
+  - name: GigabitEthernet{vc_position:1}/0/4
+    position: GigabitEthernet1/0/4
+    module_bay_types: [SFP]
 power-ports:
   - name: PSU0
     type: iec-60320-c14

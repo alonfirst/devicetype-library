@@ -60,10 +60,6 @@ interfaces:
     type: 1000base-t
   - name: GigabitEthernet{vc_position:1}/0/24
     type: 1000base-t
-  - name: TenGigabitEthernet{vc_position:1}/0/1
-    type: 10gbase-x-x2
-  - name: TenGigabitEthernet{vc_position:1}/0/2
-    type: 10gbase-x-x2
   - name: StackPort{vc_position:1}/1
     type: cisco-stackwise-plus
   - name: StackPort{vc_position:1}/2
@@ -74,3 +70,9 @@ console-ports:
 module-bays:
   - name: PSU1
     position: '1'
+  - name: TenGigabitEthernet{vc_position:1}/0/1
+    position: TenGigabitEthernet1/0/1
+    module_bay_types: [X2]
+  - name: TenGigabitEthernet{vc_position:1}/0/2
+    position: TenGigabitEthernet1/0/2
+    module_bay_types: [X2]

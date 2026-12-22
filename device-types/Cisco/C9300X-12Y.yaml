@@ -17,30 +17,6 @@ console-ports:
   - name: usb
     type: usb-mini-b
 interfaces:
-  - name: TwentyFiveGigE{vc_position:1}/0/1
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE{vc_position:1}/0/2
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE{vc_position:1}/0/3
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE{vc_position:1}/0/4
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE{vc_position:1}/0/5
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE{vc_position:1}/0/6
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE{vc_position:1}/0/7
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE{vc_position:1}/0/8
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE{vc_position:1}/0/9
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE{vc_position:1}/0/10
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE{vc_position:1}/0/11
-    type: 25gbase-x-sfp28
-  - name: TwentyFiveGigE{vc_position:1}/0/12
-    type: 25gbase-x-sfp28
   - name: StackPort{vc_position:1}/1
     type: cisco-stackwise-1t
   - name: StackPort{vc_position:1}/2
@@ -61,3 +37,39 @@ module-bays:
     position: '2'
   - name: FAN 3
     position: '3'
+  - name: TwentyFiveGigE{vc_position:1}/0/1
+    position: TwentyFiveGigE1/0/1
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE{vc_position:1}/0/2
+    position: TwentyFiveGigE1/0/2
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE{vc_position:1}/0/3
+    position: TwentyFiveGigE1/0/3
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE{vc_position:1}/0/4
+    position: TwentyFiveGigE1/0/4
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE{vc_position:1}/0/5
+    position: TwentyFiveGigE1/0/5
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE{vc_position:1}/0/6
+    position: TwentyFiveGigE1/0/6
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE{vc_position:1}/0/7
+    position: TwentyFiveGigE1/0/7
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE{vc_position:1}/0/8
+    position: TwentyFiveGigE1/0/8
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE{vc_position:1}/0/9
+    position: TwentyFiveGigE1/0/9
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE{vc_position:1}/0/10
+    position: TwentyFiveGigE1/0/10
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE{vc_position:1}/0/11
+    position: TwentyFiveGigE1/0/11
+    module_bay_types: [SFP, SFP+, SFP28]
+  - name: TwentyFiveGigE{vc_position:1}/0/12
+    position: TwentyFiveGigE1/0/12
+    module_bay_types: [SFP, SFP+, SFP28]
