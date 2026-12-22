@@ -12,6 +12,7 @@ attribute_data:
   data_rate: 1G
   form_factor: SFP
   connector_type: RJ-45
+module_bay_types: [SFP]
 comments: '[Cisco SFP Modules for Gigabit Ethernet Applications Data Sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/gigabit-ethernet-gbic-sfp-modules/datasheet-c78-366584.html)'
 interfaces:
   - name: '{module}'

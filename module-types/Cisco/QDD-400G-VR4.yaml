@@ -1,0 +1,20 @@
+---
+manufacturer: Cisco
+model: QDD-400G-VR4
+part_number: QDD-400G-VR4
+description: 400GBASE-VR4 QSFP-DD transceiver, multimode, 50 m
+weight: 100
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: QSFP-DD
+  data_rate: 400G
+  phy: 400GBASE-VR4
+  media: MMF
+  reach: 50
+  connector_type: MPO-12/APC
+module_bay_types: [QSFP-DD]
+comments: '[Cisco 400G QSFP-DD Cable and Transceiver Modules Data Sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/datasheet-c78-743172.html)'
+interfaces:
+  - name: '{module}'
+    type: 400gbase-vr4

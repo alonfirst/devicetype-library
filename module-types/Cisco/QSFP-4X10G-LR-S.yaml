@@ -1,0 +1,23 @@
+---
+manufacturer: Cisco
+model: QSFP-4X10G-LR-S
+part_number: QSFP-4X10G-LR-S
+description: 4x10GBASE-LR QSFP+ transceiver, 1310 nm, single-mode, 10 km
+weight: 100
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: QSFP+
+  data_rate: 40G
+  phy: 4x10GBASE-LR
+  media: SMF
+  reach: 10000
+  connector_type: MPO-12
+module_bay_types: [QSFP+]
+comments: |
+  [Cisco 40GBASE QSFP Modules Data Sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/data_sheet_c78-660083.html)
+
+  Modelled as one interface at the native port speed; add channel interfaces for breakout use.
+interfaces:
+  - name: '{module}'
+    type: 40gbase-x-qsfpp

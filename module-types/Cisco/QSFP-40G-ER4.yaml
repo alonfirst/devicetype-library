@@ -1,0 +1,20 @@
+---
+manufacturer: Cisco
+model: QSFP-40G-ER4
+part_number: QSFP-40G-ER4
+description: 40GBASE-ER4 QSFP+ transceiver, 1310 nm, single-mode, 40 km
+weight: 100
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: QSFP+
+  data_rate: 40G
+  phy: 40GBASE-ER4
+  media: SMF
+  reach: 40000
+  connector_type: LC
+module_bay_types: [QSFP+]
+comments: '[Cisco 40GBASE QSFP Modules Data Sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/data_sheet_c78-660083.html)'
+interfaces:
+  - name: '{module}'
+    type: 40gbase-er4

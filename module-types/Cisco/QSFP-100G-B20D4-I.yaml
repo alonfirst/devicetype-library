@@ -1,0 +1,22 @@
+---
+manufacturer: Cisco
+model: QSFP-100G-B20D4-I
+part_number: QSFP-100G-B20D4-I
+description: 100G QSFP28 transceiver, single-mode, 20 km
+weight: 100
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: QSFP28
+  data_rate: 100G
+  media: SMF
+  reach: 20000
+  connector_type: Simplex LC
+module_bay_types: [QSFP28]
+comments: |
+  [Cisco 100GBASE QSFP-100G Modules Data Sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/datasheet-c78-736282.html)
+
+  BiDi downstream end; pairs with QSFP-100G-B20U4-I.
+interfaces:
+  - name: '{module}'
+    type: 100gbase-x-qsfp28

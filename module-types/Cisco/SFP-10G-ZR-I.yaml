@@ -1,0 +1,20 @@
+---
+manufacturer: Cisco
+model: SFP-10G-ZR-I
+part_number: SFP-10G-ZR-I
+description: 10GBASE-ZR SFP+ transceiver, 1550 nm, single-mode, 70 km
+weight: 75
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: SFP+
+  data_rate: 10G
+  phy: 10GBASE-ZR
+  media: SMF
+  reach: 70000
+  connector_type: LC/PC
+module_bay_types: [SFP+]
+comments: '[Cisco 10GBASE SFP+ modules data sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/data_sheet_c78-455693.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-zr

@@ -1,0 +1,20 @@
+---
+manufacturer: Cisco
+model: WSP-Q40GLR4L
+part_number: WSP-Q40GLR4L
+description: 40GBASE-LR4-Lite QSFP+ transceiver, 1310 nm, single-mode, 2 km
+weight: 100
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: QSFP+
+  data_rate: 40G
+  phy: 40GBASE-LR4-Lite
+  media: SMF
+  reach: 2000
+  connector_type: LC
+module_bay_types: [QSFP+]
+comments: '[Cisco 40GBASE QSFP Modules Data Sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/data_sheet_c78-660083.html)'
+interfaces:
+  - name: '{module}'
+    type: 40gbase-x-qsfpp

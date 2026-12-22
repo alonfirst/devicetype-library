@@ -1,0 +1,23 @@
+---
+manufacturer: Cisco
+model: SFP-10G-LRM
+part_number: SFP-10G-LRM
+description: 10GBASE-LRM SFP+ transceiver, 1310 nm, multimode, 220 m
+weight: 75
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: SFP+
+  data_rate: 10G
+  phy: 10GBASE-LRM
+  media: MMF
+  reach: 220
+  connector_type: LC/PC
+module_bay_types: [SFP+]
+comments: |
+  [Cisco 10GBASE SFP+ modules data sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/data_sheet_c78-455693.html)
+
+  Also supports up to 300 m over single-mode fiber.
+interfaces:
+  - name: '{module}'
+    type: 10gbase-lrm

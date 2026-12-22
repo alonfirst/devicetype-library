@@ -1,0 +1,22 @@
+---
+manufacturer: Cisco
+model: FET-40G
+part_number: FET-40G
+description: 40G QSFP+ transceiver, 850 nm, multimode, 150 m
+weight: 100
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: QSFP+
+  data_rate: 40G
+  media: MMF
+  reach: 150
+  connector_type: MPO-12
+module_bay_types: [QSFP+]
+comments: |
+  [Cisco 40GBASE QSFP Modules Data Sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/data_sheet_c78-660083.html)
+
+  Fabric Extender Transceiver for links between Nexus parent switches and fabric extenders.
+interfaces:
+  - name: '{module}'
+    type: 40gbase-x-qsfpp

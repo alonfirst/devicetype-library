@@ -1,0 +1,20 @@
+---
+manufacturer: Cisco
+model: SFP-10/25G-LR-S
+part_number: SFP-10/25G-LR-S
+description: 25GBASE-LR SFP28 transceiver, 1310 nm, single-mode, 10 km
+weight: 75
+weight_unit: g
+profile: Transceiver
+attribute_data:
+  form_factor: SFP28
+  data_rate: 25G
+  phy: 25GBASE-LR
+  media: SMF
+  reach: 10000
+  connector_type: LC/PC
+module_bay_types: [SFP+, SFP28]
+comments: '[Cisco 25GBASE SFP28 Modules Data Sheet](https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/datasheet-c78-736950.html)'
+interfaces:
+  - name: '{module}'
+    type: 25gbase-lr
